@@ -1,0 +1,992 @@
+[
+ {
+  "day": 1,
+  "ar": "اللَّهُ",
+  "tr_name": "Allah",
+  "translit": "Allah",
+  "en": "Allah: the proper name of God, gathering all His beautiful names.",
+  "tr": "Bütün güzel isimleri kendinde toplayan yüce Zât'ın özel ismi.",
+  "ebced": 66,
+  "dhikr": "Yâ Allah"
+ },
+ {
+  "day": 2,
+  "ar": "الرَّحْمَنُ",
+  "tr_name": "Er-Rahmân",
+  "translit": "Ar-Rahman",
+  "en": "The Most Compassionate, whose mercy embraces all creation in this world.",
+  "tr": "Dünyada bütün yaratılmışlara merhamet eden.",
+  "ebced": 298,
+  "dhikr": "Yâ Rahmân"
+ },
+ {
+  "day": 3,
+  "ar": "الرَّحِيمُ",
+  "tr_name": "Er-Rahîm",
+  "translit": "Ar-Rahim",
+  "en": "The Most Merciful, whose special mercy is for the believers in the Hereafter.",
+  "tr": "Âhirette müminlere sonsuz rahmet eden.",
+  "ebced": 258,
+  "dhikr": "Yâ Rahîm"
+ },
+ {
+  "day": 4,
+  "ar": "الْمَلِكُ",
+  "tr_name": "El-Melik",
+  "translit": "Al-Malik",
+  "en": "The King, the true Owner and Sovereign of everything.",
+  "tr": "Mülkün gerçek sahibi, bütün kâinatın hükümdarı.",
+  "ebced": 90,
+  "dhikr": "Yâ Melik"
+ },
+ {
+  "day": 5,
+  "ar": "الْقُدُّوسُ",
+  "tr_name": "El-Kuddûs",
+  "translit": "Al-Quddus",
+  "en": "The Most Pure, free from every flaw and imperfection.",
+  "tr": "Her türlü eksiklikten uzak, tertemiz olan.",
+  "ebced": 170,
+  "dhikr": "Yâ Kuddûs"
+ },
+ {
+  "day": 6,
+  "ar": "السَّلَامُ",
+  "tr_name": "Es-Selâm",
+  "translit": "As-Salam",
+  "en": "The Source of Peace, who grants safety and peace.",
+  "tr": "Esenlik veren, kullarını selamete çıkaran.",
+  "ebced": 131,
+  "dhikr": "Yâ Selâm"
+ },
+ {
+  "day": 7,
+  "ar": "الْمُؤْمِنُ",
+  "tr_name": "El-Mü'min",
+  "translit": "Al-Mu'min",
+  "en": "The Giver of Security, who places faith and safety in hearts.",
+  "tr": "Güven veren, kalplere iman nuru koyan.",
+  "ebced": 136,
+  "dhikr": "Yâ Mü'min"
+ },
+ {
+  "day": 8,
+  "ar": "الْمُهَيْمِنُ",
+  "tr_name": "El-Müheymin",
+  "translit": "Al-Muhaymin",
+  "en": "The Guardian, who watches over and protects all things.",
+  "tr": "Her şeyi gözetip koruyan.",
+  "ebced": 145,
+  "dhikr": "Yâ Müheymin"
+ },
+ {
+  "day": 9,
+  "ar": "الْعَزِيزُ",
+  "tr_name": "El-Azîz",
+  "translit": "Al-Aziz",
+  "en": "The Almighty, mighty and never overcome.",
+  "tr": "İzzet sahibi, her şeye galip gelen.",
+  "ebced": 94,
+  "dhikr": "Yâ Azîz"
+ },
+ {
+  "day": 10,
+  "ar": "الْجَبَّارُ",
+  "tr_name": "El-Cebbâr",
+  "translit": "Al-Jabbar",
+  "en": "The Compeller, who mends what is broken and whose will is done.",
+  "tr": "Kırıkları onaran, dilediğini yaptıran.",
+  "ebced": 206,
+  "dhikr": "Yâ Cebbâr"
+ },
+ {
+  "day": 11,
+  "ar": "الْمُتَكَبِّرُ",
+  "tr_name": "El-Mütekebbir",
+  "translit": "Al-Mutakabbir",
+  "en": "The Supreme in Greatness, above all creation.",
+  "tr": "Büyüklükte eşi olmayan, her şeyden yüce.",
+  "ebced": 662,
+  "dhikr": "Yâ Mütekebbir"
+ },
+ {
+  "day": 12,
+  "ar": "الْخَالِقُ",
+  "tr_name": "El-Hâlık",
+  "translit": "Al-Khaliq",
+  "en": "The Creator, who brings everything into being from nothing.",
+  "tr": "Her şeyi yoktan yaratan.",
+  "ebced": 731,
+  "dhikr": "Yâ Hâlık"
+ },
+ {
+  "day": 13,
+  "ar": "الْبَارِئُ",
+  "tr_name": "El-Bâri'",
+  "translit": "Al-Bari'",
+  "en": "The Maker, who creates everything in perfect harmony.",
+  "tr": "Her şeyi kusursuz ve uyumlu yaratan.",
+  "ebced": 213,
+  "dhikr": "Yâ Bâri'"
+ },
+ {
+  "day": 14,
+  "ar": "الْمُصَوِّرُ",
+  "tr_name": "El-Musavvir",
+  "translit": "Al-Musawwir",
+  "en": "The Fashioner, who gives every creature its unique form.",
+  "tr": "Her varlığa kendine özgü bir şekil veren.",
+  "ebced": 336,
+  "dhikr": "Yâ Musavvir"
+ },
+ {
+  "day": 15,
+  "ar": "الْغَفَّارُ",
+  "tr_name": "El-Gaffâr",
+  "translit": "Al-Ghaffar",
+  "en": "The Ever-Forgiving, who forgives again and again.",
+  "tr": "Günahları tekrar tekrar bağışlayan.",
+  "ebced": 1281,
+  "dhikr": "Yâ Gaffâr"
+ },
+ {
+  "day": 16,
+  "ar": "الْقَهَّارُ",
+  "tr_name": "El-Kahhâr",
+  "translit": "Al-Qahhar",
+  "en": "The Subduer, to whose power everything submits.",
+  "tr": "Her şeye gücü ile galip gelen.",
+  "ebced": 306,
+  "dhikr": "Yâ Kahhâr"
+ },
+ {
+  "day": 17,
+  "ar": "الْوَهَّابُ",
+  "tr_name": "El-Vehhâb",
+  "translit": "Al-Wahhab",
+  "en": "The Bestower, who gives freely without expecting return.",
+  "tr": "Karşılıksız bol bol ihsan eden.",
+  "ebced": 14,
+  "dhikr": "Yâ Vehhâb"
+ },
+ {
+  "day": 18,
+  "ar": "الرَّزَّاقُ",
+  "tr_name": "Er-Rezzâk",
+  "translit": "Ar-Razzaq",
+  "en": "The Provider, who gives sustenance to all creation.",
+  "tr": "Bütün yaratılmışların rızkını veren.",
+  "ebced": 308,
+  "dhikr": "Yâ Rezzâk"
+ },
+ {
+  "day": 19,
+  "ar": "الْفَتَّاحُ",
+  "tr_name": "El-Fettâh",
+  "translit": "Al-Fattah",
+  "en": "The Opener, who opens the doors of mercy and ease.",
+  "tr": "Rahmet ve kolaylık kapılarını açan.",
+  "ebced": 489,
+  "dhikr": "Yâ Fettâh"
+ },
+ {
+  "day": 20,
+  "ar": "الْعَلِيمُ",
+  "tr_name": "El-Alîm",
+  "translit": "Al-Alim",
+  "en": "The All-Knowing, whose knowledge encompasses everything.",
+  "tr": "Her şeyi en ince ayrıntısıyla bilen.",
+  "ebced": 150,
+  "dhikr": "Yâ Alîm"
+ },
+ {
+  "day": 21,
+  "ar": "الْقَابِضُ",
+  "tr_name": "El-Kâbıd",
+  "translit": "Al-Qabid",
+  "en": "The Withholder, who constricts as He wills, with wisdom.",
+  "tr": "Dilediğine hikmetiyle darlık veren.",
+  "ebced": 903,
+  "dhikr": "Yâ Kâbıd"
+ },
+ {
+  "day": 22,
+  "ar": "الْبَاسِطُ",
+  "tr_name": "El-Bâsıt",
+  "translit": "Al-Basit",
+  "en": "The Extender, who expands provision and hearts.",
+  "tr": "Rızkı ve gönülleri genişleten.",
+  "ebced": 72,
+  "dhikr": "Yâ Bâsıt"
+ },
+ {
+  "day": 23,
+  "ar": "الْخَافِضُ",
+  "tr_name": "El-Hâfıd",
+  "translit": "Al-Khafid",
+  "en": "The Abaser, who lowers the arrogant.",
+  "tr": "Kibirlileri alçaltan.",
+  "ebced": 1481,
+  "dhikr": "Yâ Hâfıd"
+ },
+ {
+  "day": 24,
+  "ar": "الرَّافِعُ",
+  "tr_name": "Er-Râfi'",
+  "translit": "Ar-Rafi'",
+  "en": "The Exalter, who raises whom He wills in rank.",
+  "tr": "Dilediğinin derecesini yükselten.",
+  "ebced": 351,
+  "dhikr": "Yâ Râfi'"
+ },
+ {
+  "day": 25,
+  "ar": "الْمُعِزُّ",
+  "tr_name": "El-Muizz",
+  "translit": "Al-Mu'izz",
+  "en": "The Giver of Honour.",
+  "tr": "Dilediğine izzet ve şeref veren.",
+  "ebced": 117,
+  "dhikr": "Yâ Muizz"
+ },
+ {
+  "day": 26,
+  "ar": "الْمُذِلُّ",
+  "tr_name": "El-Müzill",
+  "translit": "Al-Mudhill",
+  "en": "The Humiliator of the arrogant and oppressors.",
+  "tr": "Dilediğini zillete düşüren.",
+  "ebced": 770,
+  "dhikr": "Yâ Müzill"
+ },
+ {
+  "day": 27,
+  "ar": "السَّمِيعُ",
+  "tr_name": "Es-Semî'",
+  "translit": "As-Sami'",
+  "en": "The All-Hearing, who hears every prayer and whisper.",
+  "tr": "Her duayı, her fısıltıyı işiten.",
+  "ebced": 180,
+  "dhikr": "Yâ Semî'"
+ },
+ {
+  "day": 28,
+  "ar": "الْبَصِيرُ",
+  "tr_name": "El-Basîr",
+  "translit": "Al-Basir",
+  "en": "The All-Seeing, from whom nothing is hidden.",
+  "tr": "Her şeyi gören, hiçbir şey ondan gizli olmayan.",
+  "ebced": 302,
+  "dhikr": "Yâ Basîr"
+ },
+ {
+  "day": 29,
+  "ar": "الْحَكَمُ",
+  "tr_name": "El-Hakem",
+  "translit": "Al-Hakam",
+  "en": "The Judge, who decides with truth.",
+  "tr": "Hakkı yerine getiren, hüküm veren.",
+  "ebced": 68,
+  "dhikr": "Yâ Hakem"
+ },
+ {
+  "day": 30,
+  "ar": "الْعَدْلُ",
+  "tr_name": "El-Adl",
+  "translit": "Al-Adl",
+  "en": "The Utterly Just.",
+  "tr": "Mutlak adalet sahibi.",
+  "ebced": 104,
+  "dhikr": "Yâ Adl"
+ },
+ {
+  "day": 31,
+  "ar": "اللَّطِيفُ",
+  "tr_name": "El-Latîf",
+  "translit": "Al-Latif",
+  "en": "The Subtle and Kind, gentle with His servants.",
+  "tr": "Kullarına lütufla, incelikle muamele eden.",
+  "ebced": 129,
+  "dhikr": "Yâ Latîf"
+ },
+ {
+  "day": 32,
+  "ar": "الْخَبِيرُ",
+  "tr_name": "El-Habîr",
+  "translit": "Al-Khabir",
+  "en": "The All-Aware of every hidden thing.",
+  "tr": "Her şeyin iç yüzünden haberdar olan.",
+  "ebced": 812,
+  "dhikr": "Yâ Habîr"
+ },
+ {
+  "day": 33,
+  "ar": "الْحَلِيمُ",
+  "tr_name": "El-Halîm",
+  "translit": "Al-Halim",
+  "en": "The Forbearing, who does not hasten to punish.",
+  "tr": "Cezalandırmakta acele etmeyen, yumuşak davranan.",
+  "ebced": 88,
+  "dhikr": "Yâ Halîm"
+ },
+ {
+  "day": 34,
+  "ar": "الْعَظِيمُ",
+  "tr_name": "El-Azîm",
+  "translit": "Al-Azim",
+  "en": "The Magnificent, whose greatness has no limit.",
+  "tr": "Büyüklüğü sınırsız olan.",
+  "ebced": 1020,
+  "dhikr": "Yâ Azîm"
+ },
+ {
+  "day": 35,
+  "ar": "الْغَفُورُ",
+  "tr_name": "El-Gafûr",
+  "translit": "Al-Ghafur",
+  "en": "The All-Forgiving, whose forgiveness is vast.",
+  "tr": "Bağışlaması çok geniş olan.",
+  "ebced": 1286,
+  "dhikr": "Yâ Gafûr"
+ },
+ {
+  "day": 36,
+  "ar": "الشَّكُورُ",
+  "tr_name": "Eş-Şekûr",
+  "translit": "Ash-Shakur",
+  "en": "The Appreciative, who rewards small deeds abundantly.",
+  "tr": "Az amele çok sevap veren.",
+  "ebced": 526,
+  "dhikr": "Yâ Şekûr"
+ },
+ {
+  "day": 37,
+  "ar": "الْعَلِيُّ",
+  "tr_name": "El-Aliyy",
+  "translit": "Al-Aliyy",
+  "en": "The Most High.",
+  "tr": "Yüceler yücesi.",
+  "ebced": 110,
+  "dhikr": "Yâ Aliyy"
+ },
+ {
+  "day": 38,
+  "ar": "الْكَبِيرُ",
+  "tr_name": "El-Kebîr",
+  "translit": "Al-Kabir",
+  "en": "The Most Great.",
+  "tr": "Büyüklükte benzeri olmayan.",
+  "ebced": 232,
+  "dhikr": "Yâ Kebîr"
+ },
+ {
+  "day": 39,
+  "ar": "الْحَفِيظُ",
+  "tr_name": "El-Hafîz",
+  "translit": "Al-Hafiz",
+  "en": "The Preserver, who protects all things.",
+  "tr": "Her şeyi koruyan, muhafaza eden.",
+  "ebced": 998,
+  "dhikr": "Yâ Hafîz"
+ },
+ {
+  "day": 40,
+  "ar": "الْمُقِيتُ",
+  "tr_name": "El-Mukît",
+  "translit": "Al-Muqit",
+  "en": "The Nourisher, who sustains every being.",
+  "tr": "Her canlının gıdasını veren.",
+  "ebced": 550,
+  "dhikr": "Yâ Mukît"
+ },
+ {
+  "day": 41,
+  "ar": "الْحَسِيبُ",
+  "tr_name": "El-Hasîb",
+  "translit": "Al-Hasib",
+  "en": "The Reckoner, who suffices His servants.",
+  "tr": "Kullarının hesabını gören, onlara yeten.",
+  "ebced": 80,
+  "dhikr": "Yâ Hasîb"
+ },
+ {
+  "day": 42,
+  "ar": "الْجَلِيلُ",
+  "tr_name": "El-Celîl",
+  "translit": "Al-Jalil",
+  "en": "The Majestic.",
+  "tr": "Celal ve azamet sahibi.",
+  "ebced": 73,
+  "dhikr": "Yâ Celîl"
+ },
+ {
+  "day": 43,
+  "ar": "الْكَرِيمُ",
+  "tr_name": "El-Kerîm",
+  "translit": "Al-Karim",
+  "en": "The Most Generous.",
+  "tr": "Keremi, ikramı bol olan.",
+  "ebced": 270,
+  "dhikr": "Yâ Kerîm"
+ },
+ {
+  "day": 44,
+  "ar": "الرَّقِيبُ",
+  "tr_name": "Er-Rakîb",
+  "translit": "Ar-Raqib",
+  "en": "The Watchful, who observes every moment.",
+  "tr": "Her an gözeten, kontrolü altında tutan.",
+  "ebced": 312,
+  "dhikr": "Yâ Rakîb"
+ },
+ {
+  "day": 45,
+  "ar": "الْمُجِيبُ",
+  "tr_name": "El-Mucîb",
+  "translit": "Al-Mujib",
+  "en": "The Responder to prayers.",
+  "tr": "Duaları kabul eden.",
+  "ebced": 55,
+  "dhikr": "Yâ Mucîb"
+ },
+ {
+  "day": 46,
+  "ar": "الْوَاسِعُ",
+  "tr_name": "El-Vâsi'",
+  "translit": "Al-Wasi'",
+  "en": "The All-Encompassing, vast in mercy and knowledge.",
+  "tr": "Rahmeti ve ilmi her şeyi kuşatan.",
+  "ebced": 137,
+  "dhikr": "Yâ Vâsi'"
+ },
+ {
+  "day": 47,
+  "ar": "الْحَكِيمُ",
+  "tr_name": "El-Hakîm",
+  "translit": "Al-Hakim",
+  "en": "The All-Wise, in whose every act there is wisdom.",
+  "tr": "Her işi hikmetli olan.",
+  "ebced": 78,
+  "dhikr": "Yâ Hakîm"
+ },
+ {
+  "day": 48,
+  "ar": "الْوَدُودُ",
+  "tr_name": "El-Vedûd",
+  "translit": "Al-Wadud",
+  "en": "The Most Loving, who loves His servants and is loved.",
+  "tr": "Kullarını seven, sevilmeye layık olan.",
+  "ebced": 20,
+  "dhikr": "Yâ Vedûd"
+ },
+ {
+  "day": 49,
+  "ar": "الْمَجِيدُ",
+  "tr_name": "El-Mecîd",
+  "translit": "Al-Majid",
+  "en": "The Most Glorious.",
+  "tr": "Şanı yüce, şerefi sonsuz olan.",
+  "ebced": 57,
+  "dhikr": "Yâ Mecîd"
+ },
+ {
+  "day": 50,
+  "ar": "الْبَاعِثُ",
+  "tr_name": "El-Bâis",
+  "translit": "Al-Ba'ith",
+  "en": "The Resurrector, who raises the dead to life.",
+  "tr": "Ölüleri dirilten.",
+  "ebced": 573,
+  "dhikr": "Yâ Bâis"
+ },
+ {
+  "day": 51,
+  "ar": "الشَّهِيدُ",
+  "tr_name": "Eş-Şehîd",
+  "translit": "Ash-Shahid",
+  "en": "The Witness to all things.",
+  "tr": "Her şeye şahit olan.",
+  "ebced": 319,
+  "dhikr": "Yâ Şehîd"
+ },
+ {
+  "day": 52,
+  "ar": "الْحَقُّ",
+  "tr_name": "El-Hakk",
+  "translit": "Al-Haqq",
+  "en": "The Truth, whose existence never changes.",
+  "tr": "Varlığı hiç değişmeyen, gerçek olan.",
+  "ebced": 108,
+  "dhikr": "Yâ Hakk"
+ },
+ {
+  "day": 53,
+  "ar": "الْوَكِيلُ",
+  "tr_name": "El-Vekîl",
+  "translit": "Al-Wakil",
+  "en": "The Trustee, the best to rely upon.",
+  "tr": "Kendisine tevekkül edilen, işleri en güzel yoluna koyan.",
+  "ebced": 66,
+  "dhikr": "Yâ Vekîl"
+ },
+ {
+  "day": 54,
+  "ar": "الْقَوِيُّ",
+  "tr_name": "El-Kaviyy",
+  "translit": "Al-Qawiyy",
+  "en": "The All-Strong.",
+  "tr": "Kudreti en üstün olan.",
+  "ebced": 116,
+  "dhikr": "Yâ Kaviyy"
+ },
+ {
+  "day": 55,
+  "ar": "الْمَتِينُ",
+  "tr_name": "El-Metîn",
+  "translit": "Al-Matin",
+  "en": "The Firm, whose strength never weakens.",
+  "tr": "Kuvveti hiç azalmayan.",
+  "ebced": 500,
+  "dhikr": "Yâ Metîn"
+ },
+ {
+  "day": 56,
+  "ar": "الْوَلِيُّ",
+  "tr_name": "El-Veliyy",
+  "translit": "Al-Waliyy",
+  "en": "The Protecting Friend of the believers.",
+  "tr": "Müminlerin dostu ve yardımcısı.",
+  "ebced": 46,
+  "dhikr": "Yâ Veliyy"
+ },
+ {
+  "day": 57,
+  "ar": "الْحَمِيدُ",
+  "tr_name": "El-Hamîd",
+  "translit": "Al-Hamid",
+  "en": "The Praiseworthy.",
+  "tr": "Her türlü övgüye layık olan.",
+  "ebced": 62,
+  "dhikr": "Yâ Hamîd"
+ },
+ {
+  "day": 58,
+  "ar": "الْمُحْصِي",
+  "tr_name": "El-Muhsî",
+  "translit": "Al-Muhsi",
+  "en": "The Counter, who knows the number of all things.",
+  "tr": "Her şeyin sayısını bilen.",
+  "ebced": 148,
+  "dhikr": "Yâ Muhsî"
+ },
+ {
+  "day": 59,
+  "ar": "الْمُبْدِئُ",
+  "tr_name": "El-Mübdi'",
+  "translit": "Al-Mubdi'",
+  "en": "The Originator, who begins creation.",
+  "tr": "Varlıkları ilk defa yaratan.",
+  "ebced": 56,
+  "dhikr": "Yâ Mübdi'"
+ },
+ {
+  "day": 60,
+  "ar": "الْمُعِيدُ",
+  "tr_name": "El-Muîd",
+  "translit": "Al-Mu'id",
+  "en": "The Restorer, who brings creation back.",
+  "tr": "Yaratılanları yeniden dirilten.",
+  "ebced": 124,
+  "dhikr": "Yâ Muîd"
+ },
+ {
+  "day": 61,
+  "ar": "الْمُحْيِي",
+  "tr_name": "El-Muhyî",
+  "translit": "Al-Muhyi",
+  "en": "The Giver of Life.",
+  "tr": "Hayat veren.",
+  "ebced": 68,
+  "dhikr": "Yâ Muhyî"
+ },
+ {
+  "day": 62,
+  "ar": "الْمُمِيتُ",
+  "tr_name": "El-Mümît",
+  "translit": "Al-Mumit",
+  "en": "The Bringer of Death.",
+  "tr": "Ölümü yaratan.",
+  "ebced": 490,
+  "dhikr": "Yâ Mümît"
+ },
+ {
+  "day": 63,
+  "ar": "الْحَيُّ",
+  "tr_name": "El-Hayy",
+  "translit": "Al-Hayy",
+  "en": "The Ever-Living.",
+  "tr": "Diri olan, ezelî ve ebedî hayat sahibi.",
+  "ebced": 18,
+  "dhikr": "Yâ Hayy"
+ },
+ {
+  "day": 64,
+  "ar": "الْقَيُّومُ",
+  "tr_name": "El-Kayyûm",
+  "translit": "Al-Qayyum",
+  "en": "The Self-Sustaining, by whom all things stand.",
+  "tr": "Her şeyi ayakta tutan.",
+  "ebced": 156,
+  "dhikr": "Yâ Kayyûm"
+ },
+ {
+  "day": 65,
+  "ar": "الْوَاجِدُ",
+  "tr_name": "El-Vâcid",
+  "translit": "Al-Wajid",
+  "en": "The Finder, who lacks nothing.",
+  "tr": "Dilediğini dilediği an bulan, hiçbir şeye muhtaç olmayan.",
+  "ebced": 14,
+  "dhikr": "Yâ Vâcid"
+ },
+ {
+  "day": 66,
+  "ar": "الْمَاجِدُ",
+  "tr_name": "El-Mâcid",
+  "translit": "Al-Majid",
+  "en": "The Noble, whose generosity is vast.",
+  "tr": "Kadri ve şanı büyük, keremi bol olan.",
+  "ebced": 48,
+  "dhikr": "Yâ Mâcid"
+ },
+ {
+  "day": 67,
+  "ar": "الْوَاحِدُ",
+  "tr_name": "El-Vâhid",
+  "translit": "Al-Wahid",
+  "en": "The One, without partner.",
+  "tr": "Bir olan, ortağı olmayan.",
+  "ebced": 19,
+  "dhikr": "Yâ Vâhid"
+ },
+ {
+  "day": 68,
+  "ar": "الصَّمَدُ",
+  "tr_name": "Es-Samed",
+  "translit": "As-Samad",
+  "en": "The Eternal Refuge, whom all need while He needs none.",
+  "tr": "Hiçbir şeye muhtaç olmayan, herkesin muhtaç olduğu.",
+  "ebced": 134,
+  "dhikr": "Yâ Samed"
+ },
+ {
+  "day": 69,
+  "ar": "الْقَادِرُ",
+  "tr_name": "El-Kâdir",
+  "translit": "Al-Qadir",
+  "en": "The All-Powerful.",
+  "tr": "Dilediğini dilediği gibi yapmaya gücü yeten.",
+  "ebced": 305,
+  "dhikr": "Yâ Kâdir"
+ },
+ {
+  "day": 70,
+  "ar": "الْمُقْتَدِرُ",
+  "tr_name": "El-Muktedir",
+  "translit": "Al-Muqtadir",
+  "en": "The Possessor of all power.",
+  "tr": "Kudret sahiplerinin üzerinde mutlak kudret sahibi.",
+  "ebced": 744,
+  "dhikr": "Yâ Muktedir"
+ },
+ {
+  "day": 71,
+  "ar": "الْمُقَدِّمُ",
+  "tr_name": "El-Mukaddim",
+  "translit": "Al-Muqaddim",
+  "en": "The Expediter, who brings forward whom He wills.",
+  "tr": "Dilediğini öne alan.",
+  "ebced": 184,
+  "dhikr": "Yâ Mukaddim"
+ },
+ {
+  "day": 72,
+  "ar": "الْمُؤَخِّرُ",
+  "tr_name": "El-Muahhir",
+  "translit": "Al-Mu'akhkhir",
+  "en": "The Delayer, who puts back whom He wills.",
+  "tr": "Dilediğini geriye bırakan.",
+  "ebced": 846,
+  "dhikr": "Yâ Muahhir"
+ },
+ {
+  "day": 73,
+  "ar": "الْأَوَّلُ",
+  "tr_name": "El-Evvel",
+  "translit": "Al-Awwal",
+  "en": "The First, without beginning.",
+  "tr": "Başlangıcı olmayan, ilk.",
+  "ebced": 37,
+  "dhikr": "Yâ Evvel"
+ },
+ {
+  "day": 74,
+  "ar": "الْآخِرُ",
+  "tr_name": "El-Âhir",
+  "translit": "Al-Akhir",
+  "en": "The Last, without end.",
+  "tr": "Sonu olmayan, son.",
+  "ebced": 801,
+  "dhikr": "Yâ Âhir"
+ },
+ {
+  "day": 75,
+  "ar": "الظَّاهِرُ",
+  "tr_name": "Ez-Zâhir",
+  "translit": "Az-Zahir",
+  "en": "The Manifest, whose signs are everywhere.",
+  "tr": "Varlığı delilleriyle apaçık olan.",
+  "ebced": 1106,
+  "dhikr": "Yâ Zâhir"
+ },
+ {
+  "day": 76,
+  "ar": "الْبَاطِنُ",
+  "tr_name": "El-Bâtın",
+  "translit": "Al-Batin",
+  "en": "The Hidden, beyond what eyes can grasp.",
+  "tr": "Gözlerden gizli, zatı idrak edilemeyen.",
+  "ebced": 62,
+  "dhikr": "Yâ Bâtın"
+ },
+ {
+  "day": 77,
+  "ar": "الْوَالِي",
+  "tr_name": "El-Vâlî",
+  "translit": "Al-Wali",
+  "en": "The Governor of all affairs.",
+  "tr": "Bütün kâinatı yöneten.",
+  "ebced": 47,
+  "dhikr": "Yâ Vâlî"
+ },
+ {
+  "day": 78,
+  "ar": "الْمُتَعَالِي",
+  "tr_name": "El-Müteâlî",
+  "translit": "Al-Muta'ali",
+  "en": "The Most Exalted.",
+  "tr": "Yaratılmışların sıfatlarından yüce olan.",
+  "ebced": 551,
+  "dhikr": "Yâ Müteâlî"
+ },
+ {
+  "day": 79,
+  "ar": "الْبَرُّ",
+  "tr_name": "El-Berr",
+  "translit": "Al-Barr",
+  "en": "The Source of All Goodness.",
+  "tr": "İyiliği ve ihsanı bol olan.",
+  "ebced": 202,
+  "dhikr": "Yâ Berr"
+ },
+ {
+  "day": 80,
+  "ar": "التَّوَّابُ",
+  "tr_name": "Et-Tevvâb",
+  "translit": "At-Tawwab",
+  "en": "The Acceptor of Repentance, again and again.",
+  "tr": "Tövbeleri tekrar tekrar kabul eden.",
+  "ebced": 409,
+  "dhikr": "Yâ Tevvâb"
+ },
+ {
+  "day": 81,
+  "ar": "الْمُنْتَقِمُ",
+  "tr_name": "El-Müntakim",
+  "translit": "Al-Muntaqim",
+  "en": "The Avenger of the oppressed against oppressors.",
+  "tr": "Zalimlerden mazlumların hakkını alan.",
+  "ebced": 630,
+  "dhikr": "Yâ Müntakim"
+ },
+ {
+  "day": 82,
+  "ar": "الْعَفُوُّ",
+  "tr_name": "El-Afüvv",
+  "translit": "Al-Afuww",
+  "en": "The Pardoner, who erases sins completely.",
+  "tr": "Günahları silip affeden.",
+  "ebced": 156,
+  "dhikr": "Yâ Afüvv"
+ },
+ {
+  "day": 83,
+  "ar": "الرَّءُوفُ",
+  "tr_name": "Er-Raûf",
+  "translit": "Ar-Ra'uf",
+  "en": "The Most Kind, full of tender compassion.",
+  "tr": "Çok şefkatli, çok merhametli.",
+  "ebced": 286,
+  "dhikr": "Yâ Raûf"
+ },
+ {
+  "day": 84,
+  "ar": "مَالِكُ الْمُلْكِ",
+  "tr_name": "Mâlikü'l-Mülk",
+  "translit": "Malik al-Mulk",
+  "en": "The Owner of All Sovereignty.",
+  "tr": "Mülkün ebedî sahibi.",
+  "ebced": 212,
+  "dhikr": "Yâ Mâlikü'l-Mülk"
+ },
+ {
+  "day": 85,
+  "ar": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+  "tr_name": "Zü'l-Celâli ve'l-İkrâm",
+  "translit": "Dhul-Jalali wal-Ikram",
+  "en": "Lord of Majesty and Generosity.",
+  "tr": "Celal ve ikram sahibi.",
+  "ebced": 1100,
+  "dhikr": "Yâ Zü'l-Celâli ve'l-İkrâm"
+ },
+ {
+  "day": 86,
+  "ar": "الْمُقْسِطُ",
+  "tr_name": "El-Muksit",
+  "translit": "Al-Muqsit",
+  "en": "The Equitable, who acts with justice.",
+  "tr": "Adaletle hükmeden.",
+  "ebced": 209,
+  "dhikr": "Yâ Muksit"
+ },
+ {
+  "day": 87,
+  "ar": "الْجَامِعُ",
+  "tr_name": "El-Câmi'",
+  "translit": "Al-Jami'",
+  "en": "The Gatherer, who will gather all on the Day of Judgment.",
+  "tr": "Herkesi mahşerde bir araya toplayan.",
+  "ebced": 114,
+  "dhikr": "Yâ Câmi'"
+ },
+ {
+  "day": 88,
+  "ar": "الْغَنِيُّ",
+  "tr_name": "El-Ganiyy",
+  "translit": "Al-Ghaniyy",
+  "en": "The Self-Sufficient, free of all need.",
+  "tr": "Hiçbir şeye muhtaç olmayan.",
+  "ebced": 1060,
+  "dhikr": "Yâ Ganiyy"
+ },
+ {
+  "day": 89,
+  "ar": "الْمُغْنِي",
+  "tr_name": "El-Mugnî",
+  "translit": "Al-Mughni",
+  "en": "The Enricher.",
+  "tr": "Dilediğini zengin eden.",
+  "ebced": 1100,
+  "dhikr": "Yâ Mugnî"
+ },
+ {
+  "day": 90,
+  "ar": "الْمَانِعُ",
+  "tr_name": "El-Mâni'",
+  "translit": "Al-Mani'",
+  "en": "The Preventer of harm, who withholds with wisdom.",
+  "tr": "Hikmetiyle dilediğini engelleyen.",
+  "ebced": 161,
+  "dhikr": "Yâ Mâni'"
+ },
+ {
+  "day": 91,
+  "ar": "الضَّارُّ",
+  "tr_name": "Ed-Dârr",
+  "translit": "Ad-Darr",
+  "en": "The Creator of hardship, for a wisdom.",
+  "tr": "Hikmeti gereği elem ve zarar verecek şeyleri yaratan.",
+  "ebced": 1001,
+  "dhikr": "Yâ Dârr"
+ },
+ {
+  "day": 92,
+  "ar": "النَّافِعُ",
+  "tr_name": "En-Nâfi'",
+  "translit": "An-Nafi'",
+  "en": "The Creator of benefit.",
+  "tr": "Fayda veren şeyleri yaratan.",
+  "ebced": 201,
+  "dhikr": "Yâ Nâfi'"
+ },
+ {
+  "day": 93,
+  "ar": "النُّورُ",
+  "tr_name": "En-Nûr",
+  "translit": "An-Nur",
+  "en": "The Light of the heavens and the earth.",
+  "tr": "Göklerin ve yerin nuru.",
+  "ebced": 256,
+  "dhikr": "Yâ Nûr"
+ },
+ {
+  "day": 94,
+  "ar": "الْهَادِي",
+  "tr_name": "El-Hâdî",
+  "translit": "Al-Hadi",
+  "en": "The Guide to the straight path.",
+  "tr": "Doğru yola ileten.",
+  "ebced": 20,
+  "dhikr": "Yâ Hâdî"
+ },
+ {
+  "day": 95,
+  "ar": "الْبَدِيعُ",
+  "tr_name": "El-Bedî'",
+  "translit": "Al-Badi'",
+  "en": "The Incomparable Originator.",
+  "tr": "Eşsiz ve örneksiz yaratan.",
+  "ebced": 86,
+  "dhikr": "Yâ Bedî'"
+ },
+ {
+  "day": 96,
+  "ar": "الْبَاقِي",
+  "tr_name": "El-Bâkî",
+  "translit": "Al-Baqi",
+  "en": "The Everlasting.",
+  "tr": "Varlığının sonu olmayan.",
+  "ebced": 113,
+  "dhikr": "Yâ Bâkî"
+ },
+ {
+  "day": 97,
+  "ar": "الْوَارِثُ",
+  "tr_name": "El-Vâris",
+  "translit": "Al-Warith",
+  "en": "The Inheritor of all.",
+  "tr": "Her şeyin asıl sahibi, varisi.",
+  "ebced": 707,
+  "dhikr": "Yâ Vâris"
+ },
+ {
+  "day": 98,
+  "ar": "الرَّشِيدُ",
+  "tr_name": "Er-Reşîd",
+  "translit": "Ar-Rashid",
+  "en": "The Guide to the right path.",
+  "tr": "Bütün işleri isabetli, doğru yolu gösteren.",
+  "ebced": 514,
+  "dhikr": "Yâ Reşîd"
+ },
+ {
+  "day": 99,
+  "ar": "الصَّبُورُ",
+  "tr_name": "Es-Sabûr",
+  "translit": "As-Sabur",
+  "en": "The Most Patient.",
+  "tr": "Çok sabırlı olan.",
+  "ebced": 298,
+  "dhikr": "Yâ Sabûr"
+ }
+]
