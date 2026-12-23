@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 2,
+  "contentVersion": 3,
   "quotes": {
     "tr": [
       "Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur. — Ra'd, 28",
@@ -611,13 +611,13 @@
     },
     {
       "key": "allahumme-inneke-afuvvun",
-      "text": "اللّٰهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
-      "transliteration": "Allâhümme inneke afüvvün tühibbü'l-afve fa'fu annî",
+      "text": "اللّٰهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "transliteration": "Allâhümme inneke afüvvün kerîmün tühibbü'l-afve fa'fu annî",
       "meaning": {
-        "tr": "Allah'ım! Sen affedicisin, affetmeyi seversin; beni affet. (Kadir gecesi duası, Tirmizî)",
-        "en": "O Allah, You are Most Forgiving and You love forgiveness, so forgive me. (Dua of Laylat al-Qadr, Tirmidhi)",
-        "nl": "O Allah, U bent de Vergevende en U houdt van vergeving, vergeef mij dus. (Smeekbede van Laylat al-Qadr, Tirmidhi)",
-        "de": "O Allah, Du bist der Verzeihende und liebst das Verzeihen, so verzeih mir. (Bittgebet der Nacht der Bestimmung, Tirmidhi)"
+        "tr": "Allah'ım! Sen affedicisin, kerimsin, affetmeyi seversin; beni affet. (Kadir gecesi ve Ramazan'ın son on gecesi duası, Tirmizî)",
+        "en": "O Allah, You are Most Forgiving and Most Generous, You love forgiveness, so forgive me. (Dua of Laylat al-Qadr and the last ten nights of Ramadan, Tirmidhi)",
+        "nl": "O Allah, U bent de Vergevende en de Edelmoedige, U houdt van vergeving, vergeef mij dus. (Smeekbede van Laylat al-Qadr en de laatste tien nachten van de Ramadan, Tirmidhi)",
+        "de": "O Allah, Du bist der Verzeihende und Edelmütige, Du liebst das Verzeihen, so verzeih mir. (Bittgebet der Nacht der Bestimmung und der letzten zehn Nächte des Ramadan, Tirmidhi)"
       },
       "target": 100,
       "category": "dua"
