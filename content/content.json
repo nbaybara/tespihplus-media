@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 1,
+  "contentVersion": 2,
   "quotes": {
     "tr": [
       "Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur. — Ra'd, 28",
@@ -320,21 +320,21 @@
       "key": "ya-muheymin",
       "seedId": 6,
       "text": "يَا مُهَيْمِنُ",
-      "transliteration": "Ya Müheymin",
+      "transliteration": "Yâ Müheymin",
       "meaning": {
-        "tr": "Koruyup gözeten, himaye eden",
+        "tr": "Ey koruyup gözeten, himaye eden",
         "en": "O Guardian who watches over all",
         "nl": "O Beschermer die over alles waakt",
         "de": "O Behüter, der über alles wacht"
       },
       "target": 145,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "ya-fettah",
       "seedId": 7,
       "text": "يَا فَتَّاحُ",
-      "transliteration": "Ya Fettah",
+      "transliteration": "Yâ Fettâh",
       "meaning": {
         "tr": "Ey açan, fetih veren",
         "en": "O Opener, who grants victory",
@@ -342,13 +342,13 @@
         "de": "O Öffner, der den Sieg schenkt"
       },
       "target": 489,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "ya-kuddus",
       "seedId": 8,
       "text": "يَا قُدُّوسُ",
-      "transliteration": "Ya Kuddüs",
+      "transliteration": "Yâ Kuddûs",
       "meaning": {
         "tr": "Ey her türlü noksanlıktan uzak olan",
         "en": "O Most Holy, free of all imperfection",
@@ -356,13 +356,13 @@
         "de": "O Heiliger, frei von jedem Makel"
       },
       "target": 170,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "el-vekil",
       "seedId": 9,
       "text": "يَا وَكِيلُ",
-      "transliteration": "El Vekil",
+      "transliteration": "Yâ Vekîl",
       "meaning": {
         "tr": "Ey vekil olan, güvenilen",
         "en": "O Trustee, the One relied upon",
@@ -370,7 +370,7 @@
         "de": "O Sachwalter, auf den man vertraut"
       },
       "target": 66,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "hasbunallahu-ve-nimel-vekil",
@@ -390,7 +390,7 @@
       "key": "ya-vehhab",
       "seedId": 11,
       "text": "يَا وَهَّابُ",
-      "transliteration": "Ya Vehhab",
+      "transliteration": "Yâ Vehhâb",
       "meaning": {
         "tr": "Ey karşılıksız bolca veren",
         "en": "O Bestower who gives freely",
@@ -398,27 +398,27 @@
         "de": "O Schenkender, der ohne Gegenleistung gibt"
       },
       "target": 14,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "ya-zulcelali-vel-ikram",
       "seedId": 12,
       "text": "يَا ذَا ٱلْجَلَالِ وَٱلْإِكْرَامِ",
-      "transliteration": "Ya Zülcelâli vel-İkrâm",
+      "transliteration": "Yâ Ze'l-celâli ve'l-ikrâm",
       "meaning": {
-        "tr": "Büyüklük ve ikram sahibi",
-        "en": "Lord of Majesty and Generosity",
-        "nl": "Heer van Majesteit en Vrijgevigheid",
-        "de": "Herr der Majestät und Großzügigkeit"
+        "tr": "Ey celâl ve ikram sahibi",
+        "en": "O Lord of Majesty and Generosity",
+        "nl": "O Heer van Majesteit en Vrijgevigheid",
+        "de": "O Herr der Majestät und Großzügigkeit"
       },
       "target": 1100,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "ya-latif",
       "seedId": 13,
       "text": "يَا لَطِيفُ",
-      "transliteration": "Ya Latif",
+      "transliteration": "Yâ Latîf",
       "meaning": {
         "tr": "Ey lütuf sahibi, incelikleri bilen",
         "en": "O Most Kind, who knows the subtleties",
@@ -426,13 +426,13 @@
         "de": "O Gütiger, der die Feinheiten kennt"
       },
       "target": 129,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "er-rezzak",
       "seedId": 14,
       "text": "يَا رَزَّاقُ",
-      "transliteration": "Er Rezzak",
+      "transliteration": "Yâ Rezzâk",
       "meaning": {
         "tr": "Ey rızık veren",
         "en": "O Provider of sustenance",
@@ -440,13 +440,13 @@
         "de": "O Versorger mit Lebensunterhalt"
       },
       "target": 308,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "ya-hamid",
       "seedId": 15,
       "text": "يَا حَمِيدُ",
-      "transliteration": "Ya Hamid",
+      "transliteration": "Yâ Hamîd",
       "meaning": {
         "tr": "Ey övülmeye layık olan",
         "en": "O Praiseworthy",
@@ -454,13 +454,13 @@
         "de": "O Lobenswerter"
       },
       "target": 62,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "ya-hafiz",
       "seedId": 16,
       "text": "يَا حَفِيظُ",
-      "transliteration": "Ya Hafız",
+      "transliteration": "Yâ Hafîz",
       "meaning": {
         "tr": "Ey koruyup muhafaza eden",
         "en": "O Preserver who protects",
@@ -468,7 +468,7 @@
         "de": "O Bewahrer, der beschützt"
       },
       "target": 998,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "rabbi-inni-lima-enzelte-ileyye-min-hayri",
@@ -502,15 +502,15 @@
       "key": "es-sekur",
       "seedId": 19,
       "text": "يَا شَكُورُ",
-      "transliteration": "Eş-Şekûr",
+      "transliteration": "Yâ Şekûr",
       "meaning": {
-        "tr": "Az iyiliğe çok mükafat veren",
-        "en": "The Appreciative, who rewards much for little",
-        "nl": "De Waarderende, die weinig goed rijk beloont",
-        "de": "Der Dankbare, der wenig Gutes reich belohnt"
+        "tr": "Ey az iyiliğe çok mükâfat veren",
+        "en": "O Appreciative, who rewards much for little",
+        "nl": "O Waarderende, die weinig goed rijk beloont",
+        "de": "O Dankbarer, der wenig Gutes reich belohnt"
       },
       "target": 526,
-      "category": "dua"
+      "category": "esma"
     },
     {
       "key": "allahumme-salli-ala-muhammedin-ve-ala-al",
@@ -588,13 +588,143 @@
       "text": "اللَّهُمَّ صَلِّ صَلَاةً كَامِلَةً وَسَلِّمْ سَلَامًا تَامًّا عَلَىٰ سَيِّدِنَا مُحَمَّدٍ الَّذِي تَنْحَلُّ بِهِ الْعُقَدُ وَتَنْفَرِجُ بِهِ الْكُرَبُ وَتُقْضَىٰ بِهِ الْحَوَائِجُ وَتُنَالُ بِهِ الرَّغَائِبُ وَحُسْنُ الْخَوَاتِمِ وَيُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ الْكَرِيمِ وَعَلَىٰ آلِهِ وَصَحْبِهِ فِي كُلِّ لَمْحَةٍ وَنَفَسٍ بِعَدَدِ كُلِّ مَعْلُومٍ لَكَ",
       "transliteration": "Salât-ı Tefriciye",
       "meaning": {
-        "tr": "O'nun hürmetine düğümler çözülür, sıkıntılar giderilir, hacetler karşılanır",
-        "en": "For his sake knots are untied, hardships lifted and needs fulfilled",
-        "nl": "Omwille van hem worden knopen ontward, zorgen verlicht en noden vervuld",
-        "de": "Um seinetwillen lösen sich Knoten, Sorgen weichen und Bitten werden erfüllt"
+        "tr": "Allah'ım! Kendisi vesilesiyle düğümlerin çözüldüğü, sıkıntıların giderildiği, ihtiyaçların karşılandığı, arzulara ve güzel sonlara erişildiği, yüzü suyu hürmetine bulutlardan yağmur istenen Efendimiz Muhammed'e, âline ve ashabına her an ve her nefeste, bildiğin her şey sayısınca tam bir salât ve selâm eyle.",
+        "en": "O Allah, send perfect blessings and complete peace upon our master Muhammad, through whom knots are untied, hardships are lifted, needs are met, hopes and good endings are attained, and rain is sought by his noble face; and upon his family and companions, in every glance and every breath, as many times as all that You know.",
+        "nl": "O Allah, zend volmaakte zegeningen en volledige vrede over onze meester Mohammed, door wie knopen worden ontward, zorgen worden verlicht, noden worden vervuld, wensen en een goed einde worden bereikt, en om wiens edele gelaat om regen wordt gevraagd; en over zijn familie en metgezellen, bij elke oogopslag en elke ademhaling, zo vaak als alles wat U weet.",
+        "de": "O Allah, sende vollkommenen Segen und vollständigen Frieden auf unseren Herrn Muhammad, durch den sich Knoten lösen, Sorgen weichen, Bedürfnisse erfüllt, Wünsche und ein gutes Ende erlangt werden und um dessen edlen Antlitzes willen um Regen gebeten wird; und auf seine Familie und Gefährten, in jedem Augenblick und jedem Atemzug, so zahlreich wie alles, was Dir bekannt ist."
       },
       "target": 41,
       "category": "dua"
+    },
+    {
+      "key": "yunus-duasi",
+      "text": "لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "transliteration": "Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn",
+      "meaning": {
+        "tr": "Senden başka hiçbir ilah yoktur. Seni bütün eksikliklerden uzak tutarım. Gerçekten ben zalimlerden oldum. (Enbiyâ, 87)",
+        "en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers. (Quran 21:87)",
+        "nl": "Er is geen god dan U, glorie zij U. Voorwaar, ik behoorde tot de onrechtplegers. (Koran 21:87)",
+        "de": "Es gibt keinen Gott außer Dir! Preis sei Dir! Gewiss, ich gehöre zu den Ungerechten. (Koran 21:87)"
+      },
+      "target": 100,
+      "category": "dua"
+    },
+    {
+      "key": "allahumme-inneke-afuvvun",
+      "text": "اللّٰهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "transliteration": "Allâhümme inneke afüvvün tühibbü'l-afve fa'fu annî",
+      "meaning": {
+        "tr": "Allah'ım! Sen affedicisin, affetmeyi seversin; beni affet. (Kadir gecesi duası, Tirmizî)",
+        "en": "O Allah, You are Most Forgiving and You love forgiveness, so forgive me. (Dua of Laylat al-Qadr, Tirmidhi)",
+        "nl": "O Allah, U bent de Vergevende en U houdt van vergeving, vergeef mij dus. (Smeekbede van Laylat al-Qadr, Tirmidhi)",
+        "de": "O Allah, Du bist der Verzeihende und liebst das Verzeihen, so verzeih mir. (Bittgebet der Nacht der Bestimmung, Tirmidhi)"
+      },
+      "target": 100,
+      "category": "dua"
+    },
+    {
+      "key": "tevhid-vahdehu",
+      "text": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيرٌ",
+      "transliteration": "Lâ ilâhe illallâhu vahdehû lâ şerîke leh, lehü'l-mülkü ve lehü'l-hamdü ve hüve alâ külli şey'in kadîr",
+      "meaning": {
+        "tr": "Allah'tan başka ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd O'na mahsustur. O her şeye kadirdir.",
+        "en": "There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things.",
+        "nl": "Er is geen god dan Allah, de Enige, zonder deelgenoot. Aan Hem behoort de heerschappij en aan Hem komt alle lof toe, en Hij is tot alles in staat.",
+        "de": "Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber. Ihm gehört die Herrschaft und Ihm gebührt das Lob, und Er hat Macht über alle Dinge."
+      },
+      "target": 100,
+      "category": "tasbih"
+    },
+    {
+      "key": "hasbiyallahu-la-ilahe-illa-hu",
+      "text": "حَسْبِيَ اللّٰهُ لَا إِلٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+      "transliteration": "Hasbiyallâhu lâ ilâhe illâ hû, aleyhi tevekkeltü ve hüve Rabbü'l-arşi'l-azîm",
+      "meaning": {
+        "tr": "Allah bana yeter. O'ndan başka hiçbir ilah yoktur. Ben yalnız O'na tevekkül ettim. O, büyük Arş'ın sahibidir. (Tevbe, 129)",
+        "en": "Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne. (Quran 9:129)",
+        "nl": "Allah is mij genoeg; er is geen god dan Hij. Op Hem vertrouw ik, en Hij is de Heer van de geweldige Troon. (Koran 9:129)",
+        "de": "Allah genügt mir. Es gibt keinen Gott außer Ihm. Auf Ihn verlasse ich mich, und Er ist der Herr des gewaltigen Thrones. (Koran 9:129)"
+      },
+      "target": 7,
+      "category": "dua"
+    },
+    {
+      "key": "ya-allah",
+      "text": "يَا اللّٰهُ",
+      "transliteration": "Yâ Allah",
+      "meaning": {
+        "tr": "Ey bütün güzel isimlerin sahibi Allah",
+        "en": "O Allah, Owner of the most beautiful names",
+        "nl": "O Allah, Bezitter van de mooiste namen",
+        "de": "O Allah, Besitzer der schönsten Namen"
+      },
+      "target": 66,
+      "category": "esma"
+    },
+    {
+      "key": "ya-rahman",
+      "text": "يَا رَحْمٰنُ",
+      "transliteration": "Yâ Rahmân",
+      "meaning": {
+        "tr": "Ey dünyada bütün yaratılmışlara merhamet eden",
+        "en": "O Most Gracious, merciful to all creation",
+        "nl": "O Erbarmer, barmhartig voor de hele schepping",
+        "de": "O Allerbarmer, barmherzig zu aller Schöpfung"
+      },
+      "target": 298,
+      "category": "esma"
+    },
+    {
+      "key": "ya-rahim",
+      "text": "يَا رَحِيمُ",
+      "transliteration": "Yâ Rahîm",
+      "meaning": {
+        "tr": "Ey ahirette müminlere çok merhamet eden",
+        "en": "O Most Merciful, especially to the believers",
+        "nl": "O Genadevolle, bijzonder barmhartig voor de gelovigen",
+        "de": "O Barmherziger, besonders zu den Gläubigen"
+      },
+      "target": 258,
+      "category": "esma"
+    },
+    {
+      "key": "ya-hayy",
+      "text": "يَا حَيُّ",
+      "transliteration": "Yâ Hayy",
+      "meaning": {
+        "tr": "Ey ezelî ve ebedî hayat sahibi, diri olan",
+        "en": "O Ever-Living",
+        "nl": "O Levende, die eeuwig leeft",
+        "de": "O Lebendiger, der ewig lebt"
+      },
+      "target": 18,
+      "category": "esma"
+    },
+    {
+      "key": "ya-kayyum",
+      "text": "يَا قَيُّومُ",
+      "transliteration": "Yâ Kayyûm",
+      "meaning": {
+        "tr": "Ey her şeyi ayakta tutan, varlığı kendinden olan",
+        "en": "O Self-Subsisting, who sustains all",
+        "nl": "O Zelfbestaande, die alles in stand houdt",
+        "de": "O Beständiger, der alles erhält"
+      },
+      "target": 156,
+      "category": "esma"
+    },
+    {
+      "key": "ya-vedud",
+      "text": "يَا وَدُودُ",
+      "transliteration": "Yâ Vedûd",
+      "meaning": {
+        "tr": "Ey kullarını çok seven ve sevilen",
+        "en": "O Most Loving",
+        "nl": "O Liefdevolle",
+        "de": "O Liebevoller"
+      },
+      "target": 20,
+      "category": "esma"
     }
   ]
 }
