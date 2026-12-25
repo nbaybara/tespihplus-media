@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 2,
+  "contentVersion": 4,
   "quotes": {
     "tr": [
       "Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur. — Ra'd, 28",
@@ -611,13 +611,13 @@
     },
     {
       "key": "allahumme-inneke-afuvvun",
-      "text": "اللّٰهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
-      "transliteration": "Allâhümme inneke afüvvün tühibbü'l-afve fa'fu annî",
+      "text": "اللّٰهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "transliteration": "Allâhümme inneke afüvvün kerîmün tühibbü'l-afve fa'fu annî",
       "meaning": {
-        "tr": "Allah'ım! Sen affedicisin, affetmeyi seversin; beni affet. (Kadir gecesi duası, Tirmizî)",
-        "en": "O Allah, You are Most Forgiving and You love forgiveness, so forgive me. (Dua of Laylat al-Qadr, Tirmidhi)",
-        "nl": "O Allah, U bent de Vergevende en U houdt van vergeving, vergeef mij dus. (Smeekbede van Laylat al-Qadr, Tirmidhi)",
-        "de": "O Allah, Du bist der Verzeihende und liebst das Verzeihen, so verzeih mir. (Bittgebet der Nacht der Bestimmung, Tirmidhi)"
+        "tr": "Allah'ım! Sen affedicisin, kerimsin, affetmeyi seversin; beni affet. (Kadir gecesi ve Ramazan'ın son on gecesi duası, Tirmizî)",
+        "en": "O Allah, You are Most Forgiving and Most Generous, You love forgiveness, so forgive me. (Dua of Laylat al-Qadr and the last ten nights of Ramadan, Tirmidhi)",
+        "nl": "O Allah, U bent de Vergevende en de Edelmoedige, U houdt van vergeving, vergeef mij dus. (Smeekbede van Laylat al-Qadr en de laatste tien nachten van de Ramadan, Tirmidhi)",
+        "de": "O Allah, Du bist der Verzeihende und Edelmütige, Du liebst das Verzeihen, so verzeih mir. (Bittgebet der Nacht der Bestimmung und der letzten zehn Nächte des Ramadan, Tirmidhi)"
       },
       "target": 100,
       "category": "dua"
@@ -725,6 +725,1328 @@
       },
       "target": 20,
       "category": "esma"
+    }
+  ],
+  "lists": [
+    {
+      "id": "peygamber-dualari",
+      "kind": "read",
+      "title": {
+        "tr": "Peygamber Duaları",
+        "en": "Prayers of the Prophets",
+        "nl": "Gebeden van de profeten",
+        "de": "Bittgebete der Propheten"
+      },
+      "subtitle": {
+        "tr": "Kur'an'da peygamberlerin ettiği dualar",
+        "en": "Supplications of the prophets in the Qur'an",
+        "nl": "Smeekbeden van de profeten in de Koran",
+        "de": "Bittgebete der Propheten im Koran"
+      },
+      "items": [
+        {
+          "title": {
+            "tr": "Hz. Âdem ve Havvâ",
+            "en": "Adam and Eve",
+            "nl": "Adam en Eva",
+            "de": "Adam und Eva"
+          },
+          "ref": {
+            "tr": "A'râf, 23",
+            "en": "Qur'an 7:23",
+            "nl": "Koran 7:23",
+            "de": "Koran 7:23"
+          },
+          "text": "رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ",
+          "transliteration": "Rabbenâ zalemnâ enfüsenâ ve in lem tağfir lenâ ve terhamnâ le nekûnenne mine'l-hâsirîn.",
+          "meaning": {
+            "tr": "Ey Rabbimiz! Biz kendimize zulmettik. Eğer bizi bağışlamaz ve bize acımazsan mutlaka ziyan edenlerden oluruz.",
+            "en": "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.",
+            "nl": "Onze Heer, wij hebben onszelf onrecht aangedaan; als U ons niet vergeeft en U niet over ons ontfermt, behoren wij zeker tot de verliezers.",
+            "de": "Unser Herr, wir haben uns selbst Unrecht zugefügt. Wenn Du uns nicht vergibst und Dich unser nicht erbarmst, werden wir gewiss zu den Verlierern gehören."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Nûh",
+            "en": "Noah",
+            "nl": "Noach",
+            "de": "Nuh"
+          },
+          "ref": {
+            "tr": "Hûd, 47",
+            "en": "Qur'an 11:47",
+            "nl": "Koran 11:47",
+            "de": "Koran 11:47"
+          },
+          "text": "رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ مَا لَيْسَ لِي بِهِۦ عِلْمٌۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِيٓ أَكُن مِّنَ ٱلْخَٰسِرِينَ",
+          "transliteration": "Rabbi innî eûzü bike en es'eleke mâ leyse lî bihî ilm, ve illâ tağfir lî ve terhamnî ekün mine'l-hâsirîn.",
+          "meaning": {
+            "tr": "Ey Rabbim! Ben senden hakkında bilgim olmayan şeyi istemekten sana sığınırım. Eğer beni bağışlamaz ve esirgemezsen, ben ziyana uğrayanlardan olurum.",
+            "en": "My Lord, I seek refuge in You from asking that of which I have no knowledge. Unless You forgive me and have mercy upon me, I will be among the losers.",
+            "nl": "Mijn Heer, ik zoek bij U bescherming tegen het vragen van iets waarvan ik geen kennis heb. Als U mij niet vergeeft en U niet over mij ontfermt, behoor ik tot de verliezers.",
+            "de": "Mein Herr, ich suche Schutz bei Dir davor, Dich um etwas zu bitten, wovon ich kein Wissen habe. Wenn Du mir nicht vergibst und Dich meiner nicht erbarmst, werde ich zu den Verlierern gehören."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Nûh",
+            "en": "Noah",
+            "nl": "Noach",
+            "de": "Nuh"
+          },
+          "ref": {
+            "tr": "Mü'minûn, 26",
+            "en": "Qur'an 23:26",
+            "nl": "Koran 23:26",
+            "de": "Koran 23:26"
+          },
+          "text": "رَبِّ ٱنصُرْنِي بِمَا كَذَّبُونِ",
+          "transliteration": "Rabbi'nsurnî bimâ kezzebûn.",
+          "meaning": {
+            "tr": "Rabbim! Beni yalanlamalarına karşı bana yardım et.",
+            "en": "My Lord, support me, for they have denied me.",
+            "nl": "Mijn Heer, help mij, want zij betichten mij van leugens.",
+            "de": "Mein Herr, hilf mir, da sie mich der Lüge bezichtigen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Nûh",
+            "en": "Noah",
+            "nl": "Noach",
+            "de": "Nuh"
+          },
+          "ref": {
+            "tr": "Nûh, 28",
+            "en": "Qur'an 71:28",
+            "nl": "Koran 71:28",
+            "de": "Koran 71:28"
+          },
+          "text": "رَّبِّ ٱغْفِرْ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا",
+          "transliteration": "Rabbiğfir lî ve li-vâlideyye ve li-men dehale beytiye mü'minen ve li'l-mü'minîne ve'l-mü'minât, ve lâ tezidi'z-zâlimîne illâ tebârâ.",
+          "meaning": {
+            "tr": "Rabbim! Beni, ana-babamı, iman etmiş olarak evime girenleri, iman eden erkekleri ve iman eden kadınları bağışla, zalimlerin de ancak helakini arttır.",
+            "en": "My Lord, forgive me and my parents, whoever enters my house as a believer, and the believing men and believing women. And do not increase the wrongdoers except in ruin.",
+            "nl": "Mijn Heer, vergeef mij en mijn ouders, wie als gelovige mijn huis binnenkomt, en de gelovige mannen en vrouwen. En laat de onrechtplegers alleen maar verder ten onder gaan.",
+            "de": "Mein Herr, vergib mir und meinen Eltern, dem, der als Gläubiger mein Haus betritt, und den gläubigen Männern und Frauen. Und lass die Ungerechten nur noch tiefer ins Verderben stürzen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Lût",
+            "en": "Lot",
+            "nl": "Lot",
+            "de": "Lut"
+          },
+          "ref": {
+            "tr": "Şuarâ, 169",
+            "en": "Qur'an 26:169",
+            "nl": "Koran 26:169",
+            "de": "Koran 26:169"
+          },
+          "text": "رَبِّ نَجِّنِي وَأَهْلِي مِمَّا يَعْمَلُونَ",
+          "transliteration": "Rabbi neccinî ve ehlî mimmâ ya'melûn.",
+          "meaning": {
+            "tr": "Rabbim! Beni ve ailemi, onların yapageldiklerinden (vebalinden) kurtar.",
+            "en": "My Lord, save me and my family from what they do.",
+            "nl": "Mijn Heer, red mij en mijn familie van wat zij doen.",
+            "de": "Mein Herr, errette mich und meine Angehörigen vor dem, was sie tun."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Lût",
+            "en": "Lot",
+            "nl": "Lot",
+            "de": "Lut"
+          },
+          "ref": {
+            "tr": "Ankebût, 30",
+            "en": "Qur'an 29:30",
+            "nl": "Koran 29:30",
+            "de": "Koran 29:30"
+          },
+          "text": "رَبِّ ٱنصُرْنِي عَلَى ٱلْقَوْمِ ٱلْمُفْسِدِينَ",
+          "transliteration": "Rabbi'nsurnî ale'l-kavmi'l-müfsidîn.",
+          "meaning": {
+            "tr": "Rabbim! Şu fesatçılar güruhuna karşı bana yardım eyle.",
+            "en": "My Lord, support me against the corrupting people.",
+            "nl": "Mijn Heer, help mij tegen het verderfzaaiende volk.",
+            "de": "Mein Herr, hilf mir gegen das Volk, das Unheil stiftet."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. İbrâhim",
+            "en": "Abraham",
+            "nl": "Abraham",
+            "de": "Ibrahim"
+          },
+          "ref": {
+            "tr": "Şuarâ, 83-85",
+            "en": "Qur'an 26:83-85",
+            "nl": "Koran 26:83-85",
+            "de": "Koran 26:83-85"
+          },
+          "text": "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِٱلصَّٰلِحِينَ وَٱجْعَل لِّي لِسَانَ صِدْقٍ فِي ٱلْأٓخِرِينَ وَٱجْعَلْنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ",
+          "transliteration": "Rabbi heb lî hukmen ve elhıknî bi's-sâlihîn. Vec'al lî lisâne sıdkın fi'l-âhirîn. Vec'alnî min veraseti cenneti'n-naîm.",
+          "meaning": {
+            "tr": "Rabbim! Bana hikmet ver ve beni iyiler arasına kat. Bana, sonra gelecekler içinde, iyilikle anılmak nasip eyle. Beni, Naim cennetinin varislerinden kıl.",
+            "en": "My Lord, grant me wisdom and join me with the righteous. Grant me an honourable mention among later generations. And make me one of the inheritors of the Garden of Bliss.",
+            "nl": "Mijn Heer, schenk mij wijsheid en voeg mij bij de rechtschapenen. Laat mij in goede herinnering blijven bij het nageslacht. En maak mij tot een van de erfgenamen van de tuin van de gelukzaligheid.",
+            "de": "Mein Herr, schenke mir Urteilskraft und nimm mich unter die Rechtschaffenen auf. Verleihe mir einen guten Ruf unter den späteren Geschlechtern. Und mach mich zu einem der Erben des Gartens der Wonne."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. İbrâhim",
+            "en": "Abraham",
+            "nl": "Abraham",
+            "de": "Ibrahim"
+          },
+          "ref": {
+            "tr": "Şuarâ, 87",
+            "en": "Qur'an 26:87",
+            "nl": "Koran 26:87",
+            "de": "Koran 26:87"
+          },
+          "text": "وَلَا تُخْزِنِي يَوْمَ يُبْعَثُونَ",
+          "transliteration": "Ve lâ tuhzinî yevme yüb'asûn.",
+          "meaning": {
+            "tr": "(İnsanların) dirilecekleri gün, beni mahcup etme.",
+            "en": "And do not disgrace me on the Day they are resurrected.",
+            "nl": "En maak mij niet te schande op de dag dat zij worden opgewekt.",
+            "de": "Und stürze mich nicht in Schande am Tag, da sie auferweckt werden."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. İbrâhim",
+            "en": "Abraham",
+            "nl": "Abraham",
+            "de": "Ibrahim"
+          },
+          "ref": {
+            "tr": "Sâffât, 100",
+            "en": "Qur'an 37:100",
+            "nl": "Koran 37:100",
+            "de": "Koran 37:100"
+          },
+          "text": "رَبِّ هَبْ لِي مِنَ ٱلصَّٰلِحِينَ",
+          "transliteration": "Rabbi heb lî mine's-sâlihîn.",
+          "meaning": {
+            "tr": "Rabbim! Bana salihlerden olacak bir evlat ver.",
+            "en": "My Lord, grant me a child from among the righteous.",
+            "nl": "Mijn Heer, schenk mij een kind dat rechtschapen is.",
+            "de": "Mein Herr, schenke mir ein Kind von den Rechtschaffenen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. İbrâhim",
+            "en": "Abraham",
+            "nl": "Abraham",
+            "de": "Ibrahim"
+          },
+          "ref": {
+            "tr": "İbrâhîm, 40",
+            "en": "Qur'an 14:40",
+            "nl": "Koran 14:40",
+            "de": "Koran 14:40"
+          },
+          "text": "رَبِّ ٱجْعَلْنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
+          "transliteration": "Rabbi'c'alnî mukîme's-salâti ve min zürriyyetî, Rabbenâ ve tekabbel duâ.",
+          "meaning": {
+            "tr": "Ey Rabbim! Beni ve soyumdan gelecekleri namazı devamlı kılanlardan eyle; ey Rabbimiz! Duamı kabul et.",
+            "en": "My Lord, make me steadfast in prayer, and also my descendants. Our Lord, accept my supplication.",
+            "nl": "Mijn Heer, maak dat ik het gebed verricht, en ook mijn nageslacht. Onze Heer, aanvaard mijn smeekbede.",
+            "de": "Mein Herr, mach, dass ich das Gebet verrichte, und auch meine Nachkommen. Unser Herr, nimm mein Bittgebet an."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. İbrâhim",
+            "en": "Abraham",
+            "nl": "Abraham",
+            "de": "Ibrahim"
+          },
+          "ref": {
+            "tr": "İbrâhîm, 41",
+            "en": "Qur'an 14:41",
+            "nl": "Koran 14:41",
+            "de": "Koran 14:41"
+          },
+          "text": "رَبَّنَا ٱغْفِرْ لِي وَلِوَٰلِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
+          "transliteration": "Rabbenağfir lî ve li-vâlideyye ve li'l-mü'minîne yevme yekûmü'l-hisâb.",
+          "meaning": {
+            "tr": "Ey Rabbimiz! (Amellerin) hesap olunacağı gün beni, ana-babamı ve müminleri bağışla.",
+            "en": "Our Lord, forgive me, my parents and the believers on the Day the reckoning takes place.",
+            "nl": "Onze Heer, vergeef mij, mijn ouders en de gelovigen op de dag dat de afrekening plaatsvindt.",
+            "de": "Unser Herr, vergib mir, meinen Eltern und den Gläubigen am Tag, da die Abrechnung stattfindet."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. İbrâhim ve İsmâil",
+            "en": "Abraham and Ishmael",
+            "nl": "Abraham en Ismaël",
+            "de": "Ibrahim und Ismail"
+          },
+          "ref": {
+            "tr": "Bakara, 128",
+            "en": "Qur'an 2:128",
+            "nl": "Koran 2:128",
+            "de": "Koran 2:128"
+          },
+          "text": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+          "transliteration": "Rabbenâ vec'alnâ müslimeyni leke ve min zürriyyetinâ ümmeten müslimeten lek, ve erinâ menâsikenâ ve tüb aleynâ, inneke ente't-tevvâbü'r-rahîm.",
+          "meaning": {
+            "tr": "Ey Rabbimiz! Bizi sana boyun eğenlerden kıl, neslimizden de sana itaat eden bir ümmet çıkar, bize ibadet usullerimizi göster, tevbemizi kabul et; zira, tevbeleri çokça kabul eden, çok merhametli olan ancak sensin.",
+            "en": "Our Lord, make us submissive to You, and from our descendants a nation submissive to You. Show us our rites of worship and accept our repentance. You are the Accepter of repentance, the Most Merciful.",
+            "nl": "Onze Heer, maak dat wij ons aan U overgeven, en maak van ons nageslacht een gemeenschap die zich aan U overgeeft. Toon ons onze riten en aanvaard ons berouw. U bent de Berouwaanvaardende, de Barmhartige.",
+            "de": "Unser Herr, mache uns Dir ergeben und aus unserer Nachkommenschaft eine Dir ergebene Gemeinschaft. Zeige uns unsere Riten und nimm unsere Reue an. Du bist ja der Reue-Annehmende, der Barmherzige."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Yûsuf",
+            "en": "Joseph",
+            "nl": "Jozef",
+            "de": "Yusuf"
+          },
+          "ref": {
+            "tr": "Yûsuf, 33",
+            "en": "Qur'an 12:33",
+            "nl": "Koran 12:33",
+            "de": "Koran 12:33"
+          },
+          "text": "رَبِّ ٱلسِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِيٓ إِلَيْهِۖ وَإِلَّا تَصْرِفْ عَنِّي كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ ٱلْجَٰهِلِينَ",
+          "transliteration": "Rabbi's-sicnü ehabbü ileyye mimmâ yed'ûnenî ileyh, ve illâ tasrif annî keydehünne asbü ileyhinne ve ekün mine'l-câhilîn.",
+          "meaning": {
+            "tr": "Rabbim! Bana zindan, bunların benden istediklerinden daha iyidir! Eğer onların hilelerini benden çevirmezsen, onlara meyleder ve cahillerden olurum!",
+            "en": "My Lord, prison is dearer to me than what they invite me to. If You do not turn their plot away from me, I might incline towards them and be among the ignorant.",
+            "nl": "Mijn Heer, de gevangenis is mij liever dan datgene waartoe zij mij uitnodigen. Als U hun list niet van mij afwendt, zal ik naar hen neigen en tot de onwetenden behoren.",
+            "de": "Mein Herr, das Gefängnis ist mir lieber als das, wozu sie mich auffordern. Wenn Du ihre List nicht von mir abwendest, werde ich mich ihnen zuneigen und zu den Toren gehören."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Yûsuf",
+            "en": "Joseph",
+            "nl": "Jozef",
+            "de": "Yusuf"
+          },
+          "ref": {
+            "tr": "Yûsuf, 101",
+            "en": "Qur'an 12:101",
+            "nl": "Koran 12:101",
+            "de": "Koran 12:101"
+          },
+          "text": "رَبِّ قَدْ ءَاتَيْتَنِي مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ ٱلْأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنْيَا وَٱلْأٓخِرَةِۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِٱلصَّٰلِحِينَ",
+          "transliteration": "Rabbi kad âteytenî mine'l-mülki ve allemtenî min te'vîli'l-ehâdîs, fâtıra's-semâvâti ve'l-ard, ente veliyyî fi'd-dünyâ ve'l-âhirah, teveffenî müslimen ve elhıknî bi's-sâlihîn.",
+          "meaning": {
+            "tr": "Ey Rabbim! Mülkten bana (nasibimi) verdin ve bana (rüyada görülen) olayların yorumunu da öğrettin. Ey gökleri ve yeri yaratan! Sen dünyada da ahirette de benim sahibimsin. Beni müslüman olarak öldür ve beni salihler arasına kat.",
+            "en": "My Lord, You have given me authority and taught me the interpretation of events. Creator of the heavens and the earth, You are my Protector in this world and the Hereafter. Let me die as a Muslim and join me with the righteous.",
+            "nl": "Mijn Heer, U hebt mij macht gegeven en mij de uitleg van gebeurtenissen geleerd. Schepper van de hemelen en de aarde, U bent mijn Beschermer in deze wereld en in het Hiernamaals. Laat mij sterven als moslim en voeg mij bij de rechtschapenen.",
+            "de": "Mein Herr, Du hast mir Herrschaft gegeben und mich die Deutung der Ereignisse gelehrt. Erschaffer der Himmel und der Erde, Du bist mein Schutzherr im Diesseits und Jenseits. Lass mich als Muslim sterben und nimm mich unter die Rechtschaffenen auf."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Eyyûb",
+            "en": "Job",
+            "nl": "Job",
+            "de": "Ayyub"
+          },
+          "ref": {
+            "tr": "Enbiyâ, 83",
+            "en": "Qur'an 21:83",
+            "nl": "Koran 21:83",
+            "de": "Koran 21:83"
+          },
+          "text": "أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+          "transliteration": "Ennî messeniye'd-durru ve ente erhamü'r-râhimîn.",
+          "meaning": {
+            "tr": "Başıma bu dert geldi. Sen, merhametlilerin en merhametlisisin.",
+            "en": "Hardship has touched me, and You are the Most Merciful of the merciful.",
+            "nl": "Mij heeft onheil getroffen en U bent de barmhartigste der barmhartigen.",
+            "de": "Mich hat Leid getroffen, und Du bist der Barmherzigste der Barmherzigen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Şuayb",
+            "en": "Shuayb",
+            "nl": "Sjoeaib",
+            "de": "Schu'aib"
+          },
+          "ref": {
+            "tr": "A'râf, 89",
+            "en": "Qur'an 7:89",
+            "nl": "Koran 7:89",
+            "de": "Koran 7:89"
+          },
+          "text": "رَبَّنَا ٱفْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِٱلْحَقِّ وَأَنتَ خَيْرُ ٱلْفَٰتِحِينَ",
+          "transliteration": "Rabbena'fteh beynenâ ve beyne kavminâ bi'l-hakkı ve ente hayrü'l-fâtihîn.",
+          "meaning": {
+            "tr": "Rabbimiz! Bizimle kavmimiz arasında adaletle hükmet! Sen hükmedenlerin en hayırlısısın.",
+            "en": "Our Lord, judge between us and our people in truth, and You are the best of judges.",
+            "nl": "Onze Heer, oordeel tussen ons en ons volk naar waarheid; U bent de beste van hen die oordelen.",
+            "de": "Unser Herr, entscheide zwischen uns und unserem Volk der Wahrheit nach, und Du bist der beste Entscheider."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Şuayb",
+            "en": "Shuayb",
+            "nl": "Sjoeaib",
+            "de": "Schu'aib"
+          },
+          "ref": {
+            "tr": "Hûd, 88",
+            "en": "Qur'an 11:88",
+            "nl": "Koran 11:88",
+            "de": "Koran 11:88"
+          },
+          "text": "وَمَا تَوْفِيقِيٓ إِلَّا بِٱللَّهِۚ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+          "transliteration": "Ve mâ tevfîkî illâ billâh, aleyhi tevekkeltü ve ileyhi ünîb.",
+          "meaning": {
+            "tr": "Başarmam ancak Allah'ın yardımı iledir. Yalnız O'na dayandım ve yalnız O'na döneceğim.",
+            "en": "My success is only through Allah. In Him I put my trust and to Him I turn.",
+            "nl": "Mijn welslagen is slechts door God. Op Hem vertrouw ik en tot Hem keer ik mij.",
+            "de": "Mein Gelingen kommt nur von Allah. Auf Ihn verlasse ich mich, und Ihm wende ich mich reuig zu."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Mûsâ",
+            "en": "Moses",
+            "nl": "Mozes",
+            "de": "Musa"
+          },
+          "ref": {
+            "tr": "Kasas, 16",
+            "en": "Qur'an 28:16",
+            "nl": "Koran 28:16",
+            "de": "Koran 28:16"
+          },
+          "text": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَٱغْفِرْ لِي",
+          "transliteration": "Rabbi innî zalemtü nefsî fağfir lî.",
+          "meaning": {
+            "tr": "Rabbim! Doğrusu kendime zulmettim. Beni bağışla.",
+            "en": "My Lord, I have wronged myself, so forgive me.",
+            "nl": "Mijn Heer, ik heb mijzelf onrecht aangedaan, vergeef mij dus.",
+            "de": "Mein Herr, ich habe mir selbst Unrecht getan, so vergib mir."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Mûsâ",
+            "en": "Moses",
+            "nl": "Mozes",
+            "de": "Musa"
+          },
+          "ref": {
+            "tr": "Kasas, 21",
+            "en": "Qur'an 28:21",
+            "nl": "Koran 28:21",
+            "de": "Koran 28:21"
+          },
+          "text": "رَبِّ نَجِّنِي مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
+          "transliteration": "Rabbi neccinî mine'l-kavmi'z-zâlimîn.",
+          "meaning": {
+            "tr": "Rabbim! Beni zalimler güruhundan kurtar.",
+            "en": "My Lord, save me from the wrongdoing people.",
+            "nl": "Mijn Heer, red mij van het onrechtvaardige volk.",
+            "de": "Mein Herr, errette mich von dem ungerechten Volk."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Mûsâ",
+            "en": "Moses",
+            "nl": "Mozes",
+            "de": "Musa"
+          },
+          "ref": {
+            "tr": "A'râf, 151",
+            "en": "Qur'an 7:151",
+            "nl": "Koran 7:151",
+            "de": "Koran 7:151"
+          },
+          "text": "رَبِّ ٱغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَۖ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+          "transliteration": "Rabbiğfir lî ve li-ahî ve edhılnâ fî rahmetike ve ente erhamü'r-râhimîn.",
+          "meaning": {
+            "tr": "Ey Rabbim, beni ve kardeşimi bağışla, bizi rahmetine kabul et. Zira sen merhametlilerin en merhametlisisin!",
+            "en": "My Lord, forgive me and my brother and admit us into Your mercy, for You are the Most Merciful of the merciful.",
+            "nl": "Mijn Heer, vergeef mij en mijn broer en laat ons binnengaan in Uw barmhartigheid; U bent de barmhartigste der barmhartigen.",
+            "de": "Mein Herr, vergib mir und meinem Bruder und lass uns in Deine Barmherzigkeit eintreten, denn Du bist der Barmherzigste der Barmherzigen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Mûsâ",
+            "en": "Moses",
+            "nl": "Mozes",
+            "de": "Musa"
+          },
+          "ref": {
+            "tr": "A'râf, 156",
+            "en": "Qur'an 7:156",
+            "nl": "Koran 7:156",
+            "de": "Koran 7:156"
+          },
+          "text": "وَٱكْتُبْ لَنَا فِي هَٰذِهِ ٱلدُّنْيَا حَسَنَةً وَفِي ٱلْأٓخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ",
+          "transliteration": "Vektüb lenâ fî hâzihi'd-dünyâ haseneten ve fi'l-âhirati innâ hüdnâ ileyk.",
+          "meaning": {
+            "tr": "Bize, bu dünyada da iyilik yaz ahirette de. Şüphesiz biz sana döndük.",
+            "en": "Decree for us good in this world and in the Hereafter. Indeed, we have turned to You.",
+            "nl": "Schrijf voor ons het goede voor in dit leven en in het Hiernamaals. Wij hebben ons tot U gewend.",
+            "de": "Bestimme für uns Gutes im Diesseits und im Jenseits. Wir haben uns Dir zugewandt."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Mûsâ",
+            "en": "Moses",
+            "nl": "Mozes",
+            "de": "Musa"
+          },
+          "ref": {
+            "tr": "Tâhâ, 25-28",
+            "en": "Qur'an 20:25-28",
+            "nl": "Koran 20:25-28",
+            "de": "Koran 20:25-28"
+          },
+          "text": "رَبِّ ٱشْرَحْ لِي صَدْرِي وَيَسِّرْ لِيٓ أَمْرِي وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِي يَفْقَهُواْ قَوْلِي",
+          "transliteration": "Rabbi'şrah lî sadrî. Ve yessir lî emrî. Vahlül ukdeten min lisânî. Yefkahû kavlî.",
+          "meaning": {
+            "tr": "Rabbim! Yüreğime genişlik ver. İşimi bana kolaylaştır. Dilimden (şu) bağı çöz. Ki sözümü anlasınlar.",
+            "en": "My Lord, expand my chest for me, ease my task for me, and untie the knot from my tongue, so that they may understand my speech.",
+            "nl": "Mijn Heer, verruim mijn borst, maak mijn taak licht, en maak de knoop in mijn tong los, zodat zij mijn woorden begrijpen.",
+            "de": "Mein Herr, weite mir meine Brust, erleichtere mir meine Aufgabe und löse den Knoten meiner Zunge, damit sie meine Worte verstehen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Firavun ailesinden mümin",
+            "en": "A believer from Pharaoh's family",
+            "nl": "Een gelovige uit de familie van Farao",
+            "de": "Ein Gläubiger aus Pharaos Leuten"
+          },
+          "ref": {
+            "tr": "Mü'min, 44",
+            "en": "Qur'an 40:44",
+            "nl": "Koran 40:44",
+            "de": "Koran 40:44"
+          },
+          "text": "وَأُفَوِّضُ أَمْرِيٓ إِلَى ٱللَّهِۚ إِنَّ ٱللَّهَ بَصِيرُۢ بِٱلْعِبَادِ",
+          "transliteration": "Ve üfevvidu emrî ila'llâh, inna'llâhe basîrun bi'l-ibâd.",
+          "meaning": {
+            "tr": "Ben işimi Allah'a havale ediyorum. Şüphesiz Allah, kullarını çok iyi görendir.",
+            "en": "I entrust my affair to Allah. Indeed, Allah sees His servants well.",
+            "nl": "Ik vertrouw mijn zaak aan God toe. God ziet Zijn dienaren goed.",
+            "de": "Ich überlasse meine Angelegenheit Allah. Allah sieht die Diener wohl."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Süleyman",
+            "en": "Solomon",
+            "nl": "Salomo",
+            "de": "Sulaiman"
+          },
+          "ref": {
+            "tr": "Neml, 19",
+            "en": "Qur'an 27:19",
+            "nl": "Koran 27:19",
+            "de": "Koran 27:19"
+          },
+          "text": "رَبِّ أَوْزِعْنِيٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِيٓ أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ",
+          "transliteration": "Rabbi evzi'nî en eşküra ni'metekelletî en'amte aleyye ve alâ vâlideyye ve en a'mele sâlihan terdâhu ve edhılnî bi-rahmetike fî ibâdike's-sâlihîn.",
+          "meaning": {
+            "tr": "Ey Rabbim! Beni, gerek bana gerekse ana-babama verdiğin nimete şükretmeye ve hoşnut olacağın iyi işler yapmaya muvaffak kıl. Rahmetinle, beni iyi kulların arasına kat.",
+            "en": "My Lord, enable me to be grateful for Your favour which You have bestowed upon me and my parents, and to do righteous deeds that please You. Admit me by Your mercy among Your righteous servants.",
+            "nl": "Mijn Heer, spoor mij aan dankbaar te zijn voor Uw gunst die U mij en mijn ouders hebt geschonken, en goede daden te doen waarmee U tevreden bent. Laat mij door Uw barmhartigheid binnengaan onder Uw rechtschapen dienaren.",
+            "de": "Mein Herr, gib mir ein, für Deine Gunst dankbar zu sein, die Du mir und meinen Eltern erwiesen hast, und rechtschaffen zu handeln, womit Du zufrieden bist. Lass mich durch Deine Barmherzigkeit unter Deine rechtschaffenen Diener eintreten."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Süleyman",
+            "en": "Solomon",
+            "nl": "Salomo",
+            "de": "Sulaiman"
+          },
+          "ref": {
+            "tr": "Sâd, 35",
+            "en": "Qur'an 38:35",
+            "nl": "Koran 38:35",
+            "de": "Koran 38:35"
+          },
+          "text": "رَبِّ ٱغْفِرْ لِي وَهَبْ لِي مُلْكًا لَّا يَنۢبَغِي لِأَحَدٍ مِّنۢ بَعْدِيٓۖ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+          "transliteration": "Rabbiğfir lî veheb lî mülken lâ yenbeğî li-ehadin min ba'dî, inneke ente'l-vehhâb.",
+          "meaning": {
+            "tr": "Rabbim! Beni bağışla; bana, benden sonra kimsenin ulaşamayacağı bir hükümranlık ver. Şüphesiz sen, daima bağışta bulunansın.",
+            "en": "My Lord, forgive me and grant me a kingdom such as no one after me will have. Indeed, You are the Bestower.",
+            "nl": "Mijn Heer, vergeef mij en schenk mij een koninkrijk zoals niemand na mij zal hebben. U bent de Schenker.",
+            "de": "Mein Herr, vergib mir und schenke mir eine Herrschaft, wie sie niemandem nach mir zusteht. Du bist ja der unablässig Schenkende."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Yûnus",
+            "en": "Jonah",
+            "nl": "Jona",
+            "de": "Yunus"
+          },
+          "ref": {
+            "tr": "Enbiyâ, 87",
+            "en": "Qur'an 21:87",
+            "nl": "Koran 21:87",
+            "de": "Koran 21:87"
+          },
+          "text": "لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+          "transliteration": "Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn.",
+          "meaning": {
+            "tr": "Senden başka hiçbir ilah yoktur. Seni tenzih ederim. Gerçekten ben zalimlerden oldum!",
+            "en": "There is no god but You. Glory be to You! Indeed, I have been among the wrongdoers.",
+            "nl": "Er is geen god dan U. Geprezen zijt Gij! Ik behoorde tot de onrechtplegers.",
+            "de": "Es gibt keinen Gott außer Dir. Preis sei Dir! Ich gehörte wahrlich zu den Ungerechten."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Zekeriyyâ",
+            "en": "Zechariah",
+            "nl": "Zacharia",
+            "de": "Zakariyya"
+          },
+          "ref": {
+            "tr": "Enbiyâ, 89",
+            "en": "Qur'an 21:89",
+            "nl": "Koran 21:89",
+            "de": "Koran 21:89"
+          },
+          "text": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+          "transliteration": "Rabbi lâ tezernî ferden ve ente hayrü'l-vârisîn.",
+          "meaning": {
+            "tr": "Rabbim! Beni yalnız bırakma! Sen, varislerin en hayırlısısın.",
+            "en": "My Lord, do not leave me alone, and You are the best of inheritors.",
+            "nl": "Mijn Heer, laat mij niet alleen achter; U bent de beste erfgenaam.",
+            "de": "Mein Herr, lass mich nicht allein, und Du bist der beste Erbe."
+          }
+        },
+        {
+          "title": {
+            "tr": "Hz. Zekeriyyâ",
+            "en": "Zechariah",
+            "nl": "Zacharia",
+            "de": "Zakariyya"
+          },
+          "ref": {
+            "tr": "Âl-i İmrân, 38",
+            "en": "Qur'an 3:38",
+            "nl": "Koran 3:38",
+            "de": "Koran 3:38"
+          },
+          "text": "رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+          "transliteration": "Rabbi heb lî min ledünke zürriyyeten tayyibeh, inneke semîu'd-duâ.",
+          "meaning": {
+            "tr": "Rabbim! Bana tarafından hayırlı bir nesil bağışla. Şüphesiz sen duayı hakkıyla işitensin.",
+            "en": "My Lord, grant me from Yourself good offspring. Indeed, You are the Hearer of supplication.",
+            "nl": "Mijn Heer, schenk mij van U goed nageslacht. U bent de Verhoorder van het gebed.",
+            "de": "Mein Herr, schenke mir von Dir gute Nachkommenschaft. Du bist ja der Erhörer des Gebets."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "Tevbe, 129",
+            "en": "Qur'an 9:129",
+            "nl": "Koran 9:129",
+            "de": "Koran 9:129"
+          },
+          "text": "حَسْبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيْهِ تَوَكَّلْتُۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+          "transliteration": "Hasbiya'llâhu lâ ilâhe illâ hû, aleyhi tevekkeltü ve hüve Rabbü'l-arşi'l-azîm.",
+          "meaning": {
+            "tr": "Allah bana yeter. O'ndan başka ilah yoktur. Ben sadece O'na güvenip dayanırım. O yüce Arş'ın sahibidir.",
+            "en": "Allah is sufficient for me. There is no god but Him. In Him I put my trust, and He is the Lord of the Great Throne.",
+            "nl": "God is mij genoeg. Er is geen god dan Hij. Op Hem vertrouw ik en Hij is de Heer van de geweldige troon.",
+            "de": "Allah genügt mir. Es gibt keinen Gott außer Ihm. Auf Ihn verlasse ich mich, und Er ist der Herr des gewaltigen Thrones."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "Enbiyâ, 112",
+            "en": "Qur'an 21:112",
+            "nl": "Koran 21:112",
+            "de": "Koran 21:112"
+          },
+          "text": "رَبِّ ٱحْكُم بِٱلْحَقِّۗ وَرَبُّنَا ٱلرَّحْمَٰنُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+          "transliteration": "Rabbi'hküm bi'l-hakk, ve Rabbüna'r-rahmânü'l-müsteânü alâ mâ tasifûn.",
+          "meaning": {
+            "tr": "Rabbim! Adaletinle hükmünü ver. Bizim Rabbimiz Rahman'dır; anlattıklarınıza karşı yardımı umulandır.",
+            "en": "My Lord, judge in truth. Our Lord is the Most Merciful, whose help is sought against what you describe.",
+            "nl": "Mijn Heer, oordeel naar waarheid. Onze Heer is de Erbarmer, bij wie hulp wordt gezocht tegen wat jullie beweren.",
+            "de": "Mein Herr, richte der Wahrheit nach. Unser Herr ist der Allerbarmer, Er ist es, bei dem Hilfe gesucht wird gegen das, was ihr beschreibt."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "Mü'minûn, 93-94",
+            "en": "Qur'an 23:93-94",
+            "nl": "Koran 23:93-94",
+            "de": "Koran 23:93-94"
+          },
+          "text": "رَّبِّ إِمَّا تُرِيَنِّي مَا يُوعَدُونَ رَبِّ فَلَا تَجْعَلْنِي فِي ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
+          "transliteration": "Rabbi immâ türiyennî mâ yûadûn. Rabbi fe lâ tec'alnî fi'l-kavmi'z-zâlimîn.",
+          "meaning": {
+            "tr": "Rabbim! Eğer onlara yöneltilen tehdidi mutlaka bana göstereceksen, bu durumda beni zalimler topluluğunun içinde bulundurma, Rabbim.",
+            "en": "My Lord, if You show me what they are promised, then, my Lord, do not place me among the wrongdoing people.",
+            "nl": "Mijn Heer, als U mij laat zien wat hun is aangezegd, plaats mij dan, mijn Heer, niet onder het onrechtvaardige volk.",
+            "de": "Mein Herr, wenn Du mich sehen lässt, was ihnen angedroht wird, dann, mein Herr, stelle mich nicht unter das ungerechte Volk."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "Mü'minûn, 97-98",
+            "en": "Qur'an 23:97-98",
+            "nl": "Koran 23:97-98",
+            "de": "Koran 23:97-98"
+          },
+          "text": "رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَٰطِينِ وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ",
+          "transliteration": "Rabbi eûzü bike min hemezâti'ş-şeyâtîn. Ve eûzü bike Rabbi en yahdurûn.",
+          "meaning": {
+            "tr": "Rabbim! Şeytanların kışkırtmalarından sana sığınırım. Onların yanımda bulunmalarından da sana sığınırım, Rabbim.",
+            "en": "My Lord, I seek refuge in You from the whisperings of the devils, and I seek refuge in You, my Lord, lest they come near me.",
+            "nl": "Mijn Heer, ik zoek bij U bescherming tegen de influisteringen van de duivels, en ik zoek bij U bescherming, mijn Heer, dat zij bij mij komen.",
+            "de": "Mein Herr, ich suche Schutz bei Dir vor den Einflüsterungen der Satane, und ich suche Schutz bei Dir, mein Herr, dass sie mich aufsuchen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "Mü'minûn, 118",
+            "en": "Qur'an 23:118",
+            "nl": "Koran 23:118",
+            "de": "Koran 23:118"
+          },
+          "text": "رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+          "transliteration": "Rabbiğfir verham ve ente hayrü'r-râhimîn.",
+          "meaning": {
+            "tr": "Rabbim! Bağışla ve merhamet et. Sen merhametlilerin en iyisisin.",
+            "en": "My Lord, forgive and have mercy, and You are the best of the merciful.",
+            "nl": "Mijn Heer, vergeef en ontferm U; U bent de beste der barmhartigen.",
+            "de": "Mein Herr, vergib und erbarme Dich, und Du bist der beste der Barmherzigen."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "İsrâ, 80",
+            "en": "Qur'an 17:80",
+            "nl": "Koran 17:80",
+            "de": "Koran 17:80"
+          },
+          "text": "رَّبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَٱجْعَل لِّي مِن لَّدُنكَ سُلْطَٰنًا نَّصِيرًا",
+          "transliteration": "Rabbi edhılnî müdhale sıdkın ve ahricnî muhrace sıdkın vec'al lî min ledünke sultânen nasîrâ.",
+          "meaning": {
+            "tr": "Rabbim! Gireceğim yere dürüstlükle girmemi sağla; çıkacağım yerden de dürüstlükle çıkmamı sağla. Bana tarafından, hakkıyla yardım edici bir kuvvet ver.",
+            "en": "My Lord, let me enter with a truthful entrance and let me leave with a truthful exit, and grant me from Yourself a supporting authority.",
+            "nl": "Mijn Heer, laat mij op oprechte wijze binnengaan en laat mij op oprechte wijze vertrekken, en geef mij van U een helpende macht.",
+            "de": "Mein Herr, lass mich auf wahrhaftige Weise eintreten und auf wahrhaftige Weise hinausgehen, und verleihe mir von Dir eine helfende Macht."
+          }
+        },
+        {
+          "title": {
+            "tr": "Peygamber Efendimiz",
+            "en": "Prophet Muhammad",
+            "nl": "Profeet Mohammed",
+            "de": "Prophet Muhammad"
+          },
+          "ref": {
+            "tr": "Tâhâ, 114",
+            "en": "Qur'an 20:114",
+            "nl": "Koran 20:114",
+            "de": "Koran 20:114"
+          },
+          "text": "رَّبِّ زِدْنِي عِلْمًا",
+          "transliteration": "Rabbi zidnî ilmâ.",
+          "meaning": {
+            "tr": "Rabbim, benim ilmimi artır.",
+            "en": "My Lord, increase me in knowledge.",
+            "nl": "Mijn Heer, geef mij meer kennis.",
+            "de": "Mein Herr, lass mich an Wissen zunehmen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "selam-ayetleri",
+      "kind": "read",
+      "title": {
+        "tr": "Selam Âyetleri",
+        "en": "Verses of Peace",
+        "nl": "Verzen van vrede",
+        "de": "Verse des Friedens"
+      },
+      "subtitle": {
+        "tr": "Kur'an'daki selam âyetleri",
+        "en": "Verses of salam in the Qur'an",
+        "nl": "Verzen over vrede (salam) in de Koran",
+        "de": "Friedensverse (Salam) im Koran"
+      },
+      "items": [
+        {
+          "ref": {
+            "tr": "En'âm, 54",
+            "en": "Qur'an 6:54",
+            "nl": "Koran 6:54",
+            "de": "Koran 6:54"
+          },
+          "text": "سَلَٰمٌ عَلَيْكُمْۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ",
+          "transliteration": "Selâmün aleyküm, ketebe Rabbüküm alâ nefsihi'r-rahmeh.",
+          "meaning": {
+            "tr": "Selam size! Rabbiniz merhamet etmeyi kendisine yazdı.",
+            "en": "Peace be upon you. Your Lord has prescribed mercy upon Himself.",
+            "nl": "Vrede zij met jullie. Jullie Heer heeft Zichzelf barmhartigheid voorgeschreven.",
+            "de": "Friede sei auf euch! Euer Herr hat Sich Selbst Barmherzigkeit vorgeschrieben."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Ra'd, 24",
+            "en": "Qur'an 13:24",
+            "nl": "Koran 13:24",
+            "de": "Koran 13:24"
+          },
+          "text": "سَلَٰمٌ عَلَيْكُم بِمَا صَبَرْتُمْۚ فَنِعْمَ عُقْبَى ٱلدَّارِ",
+          "transliteration": "Selâmün aleyküm bimâ sabertüm, fe ni'me ukbe'd-dâr.",
+          "meaning": {
+            "tr": "Sabrettiğinize karşılık size selam olsun! Dünya yurdunun sonu ne güzeldir!",
+            "en": "Peace be upon you for what you patiently endured. How excellent is the final home!",
+            "nl": "Vrede zij met jullie omdat jullie geduldig hebben volhard. Hoe goed is de uiteindelijke woning!",
+            "de": "Friede sei auf euch dafür, dass ihr geduldig wart! Wie trefflich ist die endgültige Wohnstätte!"
+          }
+        },
+        {
+          "ref": {
+            "tr": "Nahl, 32",
+            "en": "Qur'an 16:32",
+            "nl": "Koran 16:32",
+            "de": "Koran 16:32"
+          },
+          "text": "سَلَٰمٌ عَلَيْكُمُ ٱدْخُلُواْ ٱلْجَنَّةَ بِمَا كُنتُمْ تَعْمَلُونَ",
+          "transliteration": "Selâmün aleykümü'dhulü'l-cennete bimâ küntüm ta'melûn.",
+          "meaning": {
+            "tr": "Size selam olsun. Yapmış olduğunuz işlere karşılık cennete girin.",
+            "en": "Peace be upon you. Enter Paradise for what you used to do.",
+            "nl": "Vrede zij met jullie, ga de tuin binnen voor wat jullie gedaan hebben.",
+            "de": "Friede sei auf euch! Geht in den Paradiesgarten ein für das, was ihr zu tun pflegtet."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Meryem, 15",
+            "en": "Qur'an 19:15",
+            "nl": "Koran 19:15",
+            "de": "Koran 19:15"
+          },
+          "text": "وَسَلَٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا",
+          "transliteration": "Ve selâmün aleyhi yevme vülide ve yevme yemûtü ve yevme yüb'asü hayyâ.",
+          "meaning": {
+            "tr": "Doğduğu gün, öleceği gün ve diri olarak kabirden kaldırılacağı gün ona selam olsun.",
+            "en": "And peace be upon him the day he was born, the day he dies and the day he is raised alive.",
+            "nl": "En vrede zij met hem op de dag dat hij geboren werd, op de dag dat hij sterft en op de dag dat hij weer tot leven wordt opgewekt.",
+            "de": "Und Friede sei auf ihm am Tag, da er geboren wurde, am Tag, da er stirbt, und am Tag, da er wieder zum Leben auferweckt wird."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Meryem, 33",
+            "en": "Qur'an 19:33",
+            "nl": "Koran 19:33",
+            "de": "Koran 19:33"
+          },
+          "text": "وَٱلسَّلَٰمُ عَلَيَّ يَوْمَ وُلِدتُّ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا",
+          "transliteration": "Ve's-selâmü aleyye yevme vülidtü ve yevme emûtü ve yevme üb'asü hayyâ.",
+          "meaning": {
+            "tr": "Doğduğum gün, öleceğim gün ve diri olarak kabirden kaldırılacağım gün esenlik banadır.",
+            "en": "And peace is upon me the day I was born, the day I die and the day I am raised alive.",
+            "nl": "En vrede zij met mij op de dag dat ik geboren werd, op de dag dat ik sterf en op de dag dat ik weer tot leven word opgewekt.",
+            "de": "Und Friede sei auf mir am Tag, da ich geboren wurde, am Tag, da ich sterbe, und am Tag, da ich wieder zum Leben auferweckt werde."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Meryem, 47",
+            "en": "Qur'an 19:47",
+            "nl": "Koran 19:47",
+            "de": "Koran 19:47"
+          },
+          "text": "سَلَٰمٌ عَلَيْكَۖ سَأَسْتَغْفِرُ لَكَ رَبِّيٓۖ إِنَّهُۥ كَانَ بِي حَفِيًّا",
+          "transliteration": "Selâmün aleyk, se-estağfiru leke Rabbî, innehû kâne bî hafiyyâ.",
+          "meaning": {
+            "tr": "Selam sana! Rabbimden senin için mağfiret dileyeceğim. Çünkü O bana karşı çok lütufkardır.",
+            "en": "Peace be upon you. I will ask my Lord to forgive you. Indeed, He is ever gracious to me.",
+            "nl": "Vrede zij met je. Ik zal mijn Heer om vergeving voor jou vragen; Hij is mij welgezind.",
+            "de": "Friede sei auf dir! Ich werde meinen Herrn für dich um Vergebung bitten; Er ist zu mir sehr gütig."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Tâhâ, 47",
+            "en": "Qur'an 20:47",
+            "nl": "Koran 20:47",
+            "de": "Koran 20:47"
+          },
+          "text": "وَٱلسَّلَٰمُ عَلَىٰ مَنِ ٱتَّبَعَ ٱلْهُدَىٰٓ",
+          "transliteration": "Ve's-selâmü alâ meni'ttebe'a'l-hüdâ.",
+          "meaning": {
+            "tr": "Selam, hidayete uyanlaradır.",
+            "en": "And peace be upon whoever follows the guidance.",
+            "nl": "En vrede zij met wie de leiding volgt.",
+            "de": "Und Friede sei auf dem, der der Rechtleitung folgt."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Neml, 59",
+            "en": "Qur'an 27:59",
+            "nl": "Koran 27:59",
+            "de": "Koran 27:59"
+          },
+          "text": "وَسَلَٰمٌ عَلَىٰ عِبَادِهِ ٱلَّذِينَ ٱصْطَفَىٰٓ",
+          "transliteration": "Ve selâmün alâ ibâdihi'llezîna'stafâ.",
+          "meaning": {
+            "tr": "Selam olsun seçkin kıldığı kullarına.",
+            "en": "And peace be upon His servants whom He has chosen.",
+            "nl": "En vrede zij met Zijn dienaren die Hij heeft uitverkoren.",
+            "de": "Und Friede sei auf Seinen Dienern, die Er Sich auserwählt hat."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Kasas, 55",
+            "en": "Qur'an 28:55",
+            "nl": "Koran 28:55",
+            "de": "Koran 28:55"
+          },
+          "text": "سَلَٰمٌ عَلَيْكُمْ لَا نَبْتَغِي ٱلْجَٰهِلِينَ",
+          "transliteration": "Selâmün aleyküm lâ nebteği'l-câhilîn.",
+          "meaning": {
+            "tr": "Size selam olsun. Biz kendini bilmezleri istemeyiz.",
+            "en": "Peace be upon you; we do not seek the ignorant.",
+            "nl": "Vrede zij met jullie; wij zoeken geen omgang met de onwetenden.",
+            "de": "Friede sei auf euch! Wir trachten nicht nach den Toren."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Yâsîn, 58",
+            "en": "Qur'an 36:58",
+            "nl": "Koran 36:58",
+            "de": "Koran 36:58"
+          },
+          "text": "سَلَٰمٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ",
+          "transliteration": "Selâmün kavlen min Rabbin rahîm.",
+          "meaning": {
+            "tr": "Merhametli Rabb'in söylediği selam vardır.",
+            "en": "\"Peace\", a word from a Merciful Lord.",
+            "nl": "\"Vrede\", een woord van een barmhartige Heer.",
+            "de": "\"Friede!\", als Wort von einem barmherzigen Herrn."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Sâffât, 79-81",
+            "en": "Qur'an 37:79-81",
+            "nl": "Koran 37:79-81",
+            "de": "Koran 37:79-81"
+          },
+          "text": "سَلَٰمٌ عَلَىٰ نُوحٍ فِي ٱلْعَٰلَمِينَ إِنَّا كَذَٰلِكَ نَجْزِي ٱلْمُحْسِنِينَ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+          "transliteration": "Selâmün alâ Nûhın fi'l-âlemîn. İnnâ kezâlike neczi'l-muhsinîn. İnnehû min ibâdina'l-mü'minîn.",
+          "meaning": {
+            "tr": "Âlemler içinde Nuh'a selam olsun! Biz iyileri böyle mükafatlandırırız. Çünkü o, bizim mümin kullarımızdandı.",
+            "en": "Peace be upon Noah among the worlds. Thus do We reward those who do good. He was one of Our believing servants.",
+            "nl": "Vrede zij met Noach onder de wereldbewoners. Zo belonen Wij hen die goed doen. Hij behoorde tot Onze gelovige dienaren.",
+            "de": "Friede sei auf Nuh unter den Weltenbewohnern! So vergelten Wir den Gutes Tuenden. Er gehört zu Unseren gläubigen Dienern."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Sâffât, 109-111",
+            "en": "Qur'an 37:109-111",
+            "nl": "Koran 37:109-111",
+            "de": "Koran 37:109-111"
+          },
+          "text": "سَلَٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ كَذَٰلِكَ نَجْزِي ٱلْمُحْسِنِينَ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+          "transliteration": "Selâmün alâ İbrâhîm. Kezâlike neczi'l-muhsinîn. İnnehû min ibâdina'l-mü'minîn.",
+          "meaning": {
+            "tr": "İbrahim'e selam olsun! Biz iyileri böyle mükafatlandırırız. Çünkü o, bizim mümin kullarımızdandır.",
+            "en": "Peace be upon Abraham. Thus do We reward those who do good. He was one of Our believing servants.",
+            "nl": "Vrede zij met Abraham. Zo belonen Wij hen die goed doen. Hij behoorde tot Onze gelovige dienaren.",
+            "de": "Friede sei auf Ibrahim! So vergelten Wir den Gutes Tuenden. Er gehört zu Unseren gläubigen Dienern."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Sâffât, 120-122",
+            "en": "Qur'an 37:120-122",
+            "nl": "Koran 37:120-122",
+            "de": "Koran 37:120-122"
+          },
+          "text": "سَلَٰمٌ عَلَىٰ مُوسَىٰ وَهَٰرُونَ إِنَّا كَذَٰلِكَ نَجْزِي ٱلْمُحْسِنِينَ إِنَّهُمَا مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+          "transliteration": "Selâmün alâ Mûsâ ve Hârûn. İnnâ kezâlike neczi'l-muhsinîn. İnnehümâ min ibâdina'l-mü'minîn.",
+          "meaning": {
+            "tr": "Musa ve Harun'a selam olsun! Doğrusu biz, iyileri böylece mükafatlandırırız. Şüphesiz, ikisi de mümin kullarımızdandı.",
+            "en": "Peace be upon Moses and Aaron. Thus do We reward those who do good. They were both of Our believing servants.",
+            "nl": "Vrede zij met Mozes en Aäron. Zo belonen Wij hen die goed doen. Zij behoorden beiden tot Onze gelovige dienaren.",
+            "de": "Friede sei auf Musa und Harun! So vergelten Wir den Gutes Tuenden. Sie gehören beide zu Unseren gläubigen Dienern."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Sâffât, 130-132",
+            "en": "Qur'an 37:130-132",
+            "nl": "Koran 37:130-132",
+            "de": "Koran 37:130-132"
+          },
+          "text": "سَلَٰمٌ عَلَىٰٓ إِلْ يَاسِينَ إِنَّا كَذَٰلِكَ نَجْزِي ٱلْمُحْسِنِينَ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+          "transliteration": "Selâmün alâ İl-yâsîn. İnnâ kezâlike neczi'l-muhsinîn. İnnehû min ibâdina'l-mü'minîn.",
+          "meaning": {
+            "tr": "İlyas'a selam olsun! Şüphesiz biz, iyileri işte böyle mükafatlandırırız. Çünkü o, bizim mümin kullarımızdandı.",
+            "en": "Peace be upon Elias. Thus do We reward those who do good. He was one of Our believing servants.",
+            "nl": "Vrede zij met Elias. Zo belonen Wij hen die goed doen. Hij behoorde tot Onze gelovige dienaren.",
+            "de": "Friede sei auf Ilyas! So vergelten Wir den Gutes Tuenden. Er gehört zu Unseren gläubigen Dienern."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Sâffât, 181",
+            "en": "Qur'an 37:181",
+            "nl": "Koran 37:181",
+            "de": "Koran 37:181"
+          },
+          "text": "وَسَلَٰمٌ عَلَى ٱلْمُرْسَلِينَ",
+          "transliteration": "Ve selâmün ale'l-mürselîn.",
+          "meaning": {
+            "tr": "Gönderilen bütün peygamberlere selam olsun.",
+            "en": "And peace be upon the messengers.",
+            "nl": "En vrede zij met de gezanten.",
+            "de": "Und Friede sei auf den Gesandten."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Zümer, 73",
+            "en": "Qur'an 39:73",
+            "nl": "Koran 39:73",
+            "de": "Koran 39:73"
+          },
+          "text": "سَلَٰمٌ عَلَيْكُمْ طِبْتُمْ فَٱدْخُلُوهَا خَٰلِدِينَ",
+          "transliteration": "Selâmün aleyküm tıbtüm fedhulûhâ hâlidîn.",
+          "meaning": {
+            "tr": "Selam size! Tertemiz geldiniz. Artık ebedi kalmak üzere girin buraya.",
+            "en": "Peace be upon you; you have done well, so enter it to abide eternally.",
+            "nl": "Vrede zij met jullie, jullie waren goed, ga hem dus binnen om er eeuwig in te blijven.",
+            "de": "Friede sei auf euch! Ihr seid gut gewesen, so tretet in ihn ein, ewig darin zu bleiben."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Kadr, 5",
+            "en": "Qur'an 97:5",
+            "nl": "Koran 97:5",
+            "de": "Koran 97:5"
+          },
+          "text": "سَلَٰمٌ هِيَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+          "transliteration": "Selâmün hiye hattâ matla'i'l-fecr.",
+          "meaning": {
+            "tr": "O gece, esenlik doludur. Ta fecrin doğuşuna kadar.",
+            "en": "Peace it is until the emergence of dawn.",
+            "nl": "Vrede is zij, tot het aanbreken van de dageraad.",
+            "de": "Friede ist sie bis zum Aufgang der Morgenröte."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hifz-ayetleri",
+      "kind": "read",
+      "title": {
+        "tr": "Hıfz Âyetleri",
+        "en": "Verses of Protection",
+        "nl": "Verzen van bescherming",
+        "de": "Verse des Schutzes"
+      },
+      "subtitle": {
+        "tr": "Koruma duası ve âyetleri",
+        "en": "A prayer of protection with Qur'anic verses",
+        "nl": "Een smeekbede om bescherming met Koranverzen",
+        "de": "Ein Schutzgebet mit Koranversen"
+      },
+      "items": [
+        {
+          "ref": {
+            "tr": "Fussilet, 42",
+            "en": "Qur'an 41:42",
+            "nl": "Koran 41:42",
+            "de": "Koran 41:42"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا مِنْ بَيْنِ أَيْدِينَا وَمِنْ خَلْفِنَا وَعَنْ أَيْمَانِنَا وَعَنْ شَمَائِلِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاحْفَظْ دِينَنَا بِمَا حَفِظْتَ بِهِ كِتَابَكَ الْعَزِيزَ الَّذِي: ﴿لَّا يَأْتِيهِ ٱلْبَٰطِلُ مِنۢ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِۦۖ تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ min beyni eydînâ ve min halfinâ ve an eymâninâ ve an şemâilinâ ebeden mâ ebkaytenâ, vahfaz dînenâ bimâ hafizte bihî kitâbeke'l-azîze'llezî: Lâ ye'tîhi'l-bâtılü min beyni yedeyhi ve lâ min halfih, tenzîlün min hakîmin hamîd.",
+          "meaning": {
+            "tr": "Allah'ım! Bizi yaşattığın sürece önümüzden, arkamızdan, sağımızdan ve solumuzdan gelecek bütün düşmanlarımızdan daima koru. Dinimizi de, hakkında \"Ona önünden de ardından da batıl gelemez. O, hikmet sahibi, çok övülen Allah'tan indirilmiştir\" buyurduğun aziz Kitabını koruduğun gibi koru.",
+            "en": "O Allah, protect us from all our enemies, from before us and behind us, from our right and our left, for as long as You keep us alive. And protect our religion as You protected Your mighty Book, of which You said: \"Falsehood cannot approach it from before it or from behind it; it is a revelation from One Wise and Praiseworthy.\"",
+            "nl": "Allah, bescherm ons altijd tegen al onze vijanden, van voren en van achteren, van rechts en van links, zolang U ons in leven houdt. En bescherm ons geloof zoals U Uw machtige Boek hebt beschermd, waarover U zei: \"Valsheid kan het niet benaderen, niet van voren en niet van achteren; het is een neerzending van een Wijze, Lofwaardige.\"",
+            "de": "O Allah, beschütze uns stets vor all unseren Feinden, von vorn und von hinten, von rechts und von links, solange Du uns am Leben hältst. Und beschütze unsere Religion, wie Du Dein mächtiges Buch beschützt hast, von dem Du sagtest: \"Das Falsche kommt nicht an es heran, weder von vorn noch von hinten; es ist eine Offenbarung von einem Allweisen und Lobenswürdigen.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Hicr, 9",
+            "en": "Qur'an 15:9",
+            "nl": "Koran 15:9",
+            "de": "Koran 15:9"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ الذِّكْرَ حَيْثُ قُلْتَ: ﴿إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihi'z-zikra haysü kulte: İnnâ nahnü nezzelne'z-zikra ve innâ lehû le-hâfizûn.",
+          "meaning": {
+            "tr": "Allah'ım! \"Zikri (Kur'an'ı) kesinlikle biz indirdik; elbette onu yine biz koruyacağız\" buyurarak onu koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protected the Reminder, when You said: \"Indeed, it is We who sent down the Reminder, and indeed, We will be its guardian.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U de Vermaning hebt beschermd, toen U zei: \"Wij hebben de Vermaning neergezonden en Wij zijn er de bewaarders van.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du die Ermahnung beschützt hast, als Du sagtest: \"Wir haben die Ermahnung offenbart, und Wir werden sie wahrlich bewahren.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Sâffât, 7",
+            "en": "Qur'an 37:7",
+            "nl": "Koran 37:7",
+            "de": "Koran 37:7"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ السَّمَاءَ حَيْثُ قُلْتَ: ﴿وَحِفْظًا مِّن كُلِّ شَيْطَٰنٍ مَّارِدٍ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihi's-semâe haysü kulte: Ve hıfzan min külli şeytânin mârid.",
+          "meaning": {
+            "tr": "Allah'ım! \"Gökyüzünü itaat dışına çıkan her şeytandan koruduk\" buyurarak göğü koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protected the heaven, when You said: \"And as protection against every rebellious devil.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U de hemel hebt beschermd, toen U zei: \"En als bescherming tegen iedere opstandige duivel.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du den Himmel beschützt hast, als Du sagtest: \"Und als Schutz vor jedem rebellischen Satan.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Enbiyâ, 82",
+            "en": "Qur'an 21:82",
+            "nl": "Koran 21:82",
+            "de": "Koran 21:82"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ عَبْدَكَ الَّذِي فَهَّمْتَ وَسَخَّرْتَ لَهُ الشَّيَاطِينَ ثُمَّ قُلْتَ: ﴿وَكُنَّا لَهُمْ حَٰفِظِينَ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihî abdeke'llezî fehhemte ve sahharte lehü'ş-şeyâtîne sümme kulte: Ve künnâ lehüm hâfizîn.",
+          "meaning": {
+            "tr": "Allah'ım! Anlayış verdiğin ve şeytanları emrine verdiğin kulunu (Hz. Süleyman'ı) \"Biz onları gözetim altında tutuyorduk\" buyurarak koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protected Your servant (Solomon), to whom You gave understanding and made the devils subservient, then said: \"And We were guarding over them.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U Uw dienaar (Salomo) hebt beschermd, aan wie U inzicht gaf en de duivels onderwierp, toen U zei: \"En Wij hielden over hen de wacht.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du Deinen Diener (Sulaiman) beschützt hast, dem Du Einsicht gabst und die Satane dienstbar machtest, und dann sagtest: \"Und Wir waren es, die über sie wachten.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Enbiyâ, 32",
+            "en": "Qur'an 21:32",
+            "nl": "Koran 21:32",
+            "de": "Koran 21:32"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ السَّقْفَ الْمَحْفُوظَ حَيْثُ قُلْتَ: ﴿وَجَعَلْنَا ٱلسَّمَآءَ سَقْفًا مَّحْفُوظًا﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihi's-sakfe'l-mahfûza haysü kulte: Ve cealne's-semâe sakfen mahfûzâ.",
+          "meaning": {
+            "tr": "Allah'ım! \"Biz gökyüzünü korunmuş bir tavan yaptık\" buyurarak o korunmuş tavanı koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protected the guarded canopy, when You said: \"And We made the sky a protected canopy.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U het beschermde dak hebt beschermd, toen U zei: \"En Wij hebben de hemel tot een beschermd dak gemaakt.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du das bewahrte Dach beschützt hast, als Du sagtest: \"Und Wir haben den Himmel zu einem wohlbehüteten Dach gemacht.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Bakara, 255",
+            "en": "Qur'an 2:255",
+            "nl": "Koran 2:255",
+            "de": "Koran 2:255"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ السَّمٰوَاتِ وَالْأَرْضَ: ﴿وَلَا يَـُٔودُهُۥ حِفْظُهُمَاۚ وَهُوَ ٱلْعَلِيُّ ٱلْعَظِيمُ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihi's-semâvâti ve'l-ard: Ve lâ yeûdühû hıfzuhümâ ve hüve'l-aliyyü'l-azîm.",
+          "meaning": {
+            "tr": "Allah'ım! \"Gökleri ve yeri koruyup gözetmek O'na ağır gelmez. O yücedir, büyüktür\" buyurarak gökleri ve yeri koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protect the heavens and the earth: \"Their preservation does not tire Him, and He is the Most High, the Most Great.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U de hemelen en de aarde beschermt: \"Het bewaren ervan valt Hem niet zwaar; Hij is de Verhevene, de Geweldige.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du die Himmel und die Erde beschützt: \"Ihre Behütung beschwert Ihn nicht, und Er ist der Erhabene, der Gewaltige.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "En'âm, 61",
+            "en": "Qur'an 6:61",
+            "nl": "Koran 6:61",
+            "de": "Koran 6:61"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ عِبَادَكَ الْمَحْفُوظِينَ الَّذِينَ قُلْتَ: ﴿وَهُوَ ٱلْقَاهِرُ فَوْقَ عِبَادِهِۦۖ وَيُرْسِلُ عَلَيْكُمْ حَفَظَةً﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihî ibâdeke'l-mahfûzîne'llezîne kulte: Ve hüve'l-kâhiru fevka ibâdihî ve yürsilü aleyküm hafazah.",
+          "meaning": {
+            "tr": "Allah'ım! \"O, kullarının üstünde yegâne kudret sahibidir. Size koruyucular gönderir\" buyurarak korunmuş kullarını koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protect Your guarded servants, of whom You said: \"He is the Subjugator over His servants, and He sends guardians over you.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U Uw beschermde dienaren beschermt, over wie U zei: \"Hij is de Overweldiger boven Zijn dienaren en Hij zendt behoeders over jullie.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du Deine behüteten Diener beschützt, von denen Du sagtest: \"Er ist der Bezwinger über Seinen Dienern, und Er sendet Hüter über euch.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Fussilet, 12",
+            "en": "Qur'an 41:12",
+            "nl": "Koran 41:12",
+            "de": "Koran 41:12"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ السَّمَاءَ حَيْثُ قُلْتَ: ﴿وَزَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِمَصَٰبِيحَ وَحِفْظًاۚ ذَٰلِكَ تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihi's-semâe haysü kulte: Ve zeyyenne's-semâe'd-dünyâ bi-mesâbîha ve hıfzâ, zâlike takdîrü'l-azîzi'l-alîm.",
+          "meaning": {
+            "tr": "Allah'ım! \"Yakın semayı kandillerle donattık ve onu koruduk. İşte bu, aziz ve alîm Allah'ın takdiridir\" buyurarak göğü koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protected the heaven, when You said: \"And We adorned the nearest heaven with lamps and as protection. That is the decree of the Mighty, the Knowing.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U de hemel hebt beschermd, toen U zei: \"En Wij hebben de nabije hemel met lampen versierd en tot bescherming. Dat is de beschikking van de Machtige, de Wetende.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du den Himmel beschützt hast, als Du sagtest: \"Und Wir haben den untersten Himmel mit Lampen geschmückt und zum Schutz. Das ist die Anordnung des Allmächtigen und Allwissenden.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Bürûc, 21-22",
+            "en": "Qur'an 85:21-22",
+            "nl": "Koran 85:21-22",
+            "de": "Koran 85:21-22"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِاللَّوْحِ الْمَحْفُوظِ حَيْثُ قُلْتَ: ﴿بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ فِي لَوْحٍ مَّحْفُوظِۭ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bi'l-levhi'l-mahfûzi haysü kulte: Bel hüve Kur'ânün mecîd. Fî levhin mahfûz.",
+          "meaning": {
+            "tr": "Allah'ım! \"O şerefli bir Kur'an'dır; Levh-i Mahfuz'dadır\" buyurarak Levh-i Mahfuz'u koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protected the Preserved Tablet, when You said: \"Rather, it is a glorious Qur'an, in a Preserved Tablet.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U de Bewaarde Tafel hebt beschermd, toen U zei: \"Het is een roemrijke Koran, op een bewaarde tafel.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du die Wohlverwahrte Tafel beschützt hast, als Du sagtest: \"Es ist vielmehr ein ruhmvoller Qur'an auf einer wohlverwahrten Tafel.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Ra'd, 11",
+            "en": "Qur'an 13:11",
+            "nl": "Koran 13:11",
+            "de": "Koran 13:11"
+          },
+          "text": "اَللّٰهُمَّ احْفَظْنَا مِنْ جَمِيعِ أَعْدَائِنَا بِمَا حَفِظْتَ بِهِ عِبَادَكَ حَيْثُ قُلْتَ: ﴿لَهُۥ مُعَقِّبَٰتٌ مِّنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ يَحْفَظُونَهُۥ مِنْ أَمْرِ ٱللَّهِ﴾",
+          "transliteration": "Allâhümmahfaznâ min cemî'i a'dâinâ bimâ hafizte bihî ibâdeke haysü kulte: Lehû muakkıbâtün min beyni yedeyhi ve min halfihî yahfazûnehû min emri'llâh.",
+          "meaning": {
+            "tr": "Allah'ım! \"İnsanın önünde ve arkasında, Allah'ın emriyle onu koruyan takipçi melekler vardır\" buyurarak kullarını koruduğun gibi bizi bütün düşmanlarımızdan koru.",
+            "en": "O Allah, protect us from all our enemies as You protect Your servants, when You said: \"For each one are successive angels before and behind him, who protect him by the command of Allah.\"",
+            "nl": "Allah, bescherm ons tegen al onze vijanden, zoals U Uw dienaren beschermt, toen U zei: \"Ieder heeft volgengelen voor en achter zich, die hem op bevel van God behoeden.\"",
+            "de": "O Allah, beschütze uns vor all unseren Feinden, wie Du Deine Diener beschützt, als Du sagtest: \"Jeder hat Begleiter vor sich und hinter sich, die ihn auf Allahs Befehl behüten.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Yûsuf, 64",
+            "en": "Qur'an 12:64",
+            "nl": "Koran 12:64",
+            "de": "Koran 12:64"
+          },
+          "text": "اَللّٰهُمَّ أَسْتَحْفِظُكَ بِمَا يَسْتَحْفِظُكَ بِهِ عَبْدُكَ وَابْنُ عَبْدِكَ وَنَبِيُّكَ يَعْقُوبُ حَيْثُ قَالَ: ﴿فَٱللَّهُ خَيْرٌ حَٰفِظًاۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ﴾",
+          "transliteration": "Allâhümme estahfizuke bimâ yestahfizuke bihî abdüke vebnü abdike ve nebiyyüke Ya'kûbü haysü kâle: Fallâhu hayrun hâfizâ, ve hüve erhamü'r-râhimîn.",
+          "meaning": {
+            "tr": "Allah'ım! Kulun, kulunun oğlu ve peygamberin Yakub'un \"Allah en hayırlı koruyucudur. O, merhametlilerin en merhametlisidir\" diyerek senden koruma dilediği gibi ben de senden koruma dilerim.",
+            "en": "O Allah, I ask You for protection as Your servant, the son of Your servant and Your prophet Jacob asked You for it, when he said: \"Allah is the best guardian, and He is the Most Merciful of the merciful.\"",
+            "nl": "Allah, ik vraag U om bescherming zoals Uw dienaar, de zoon van Uw dienaar en Uw profeet Jakob U daarom vroeg, toen hij zei: \"God is de beste behoeder en Hij is de barmhartigste der barmhartigen.\"",
+            "de": "O Allah, ich bitte Dich um Schutz, wie Dein Diener, der Sohn Deines Dieners und Dein Prophet Ya'qub Dich darum bat, als er sagte: \"Allah ist der beste Hüter, und Er ist der Barmherzigste der Barmherzigen.\""
+          }
+        },
+        {
+          "ref": {
+            "tr": "Ahzâb, 3",
+            "en": "Qur'an 33:3",
+            "nl": "Koran 33:3",
+            "de": "Koran 33:3"
+          },
+          "text": "اَللّٰهُمَّ احْرُسْنَا بِعَيْنِكَ وَاحْفَظْنَا بِحِفْظِكَ يَا أَكْرَمَ الْقَادِرِينَ وَيَا أَرْحَمَ الرَّاحِمِينَ، وَرَمَيْتُ كُلَّ مَنْ يُرِيدُ بِنَا سُوءًا بِحَسْبِيَ اللّٰهُ وَنِعْمَ الْوَكِيلُ، وَبِكٓهٰيٰعٓصٓ، وَبِحٰمٓ عٓسٓقٓ، وَبِالتَّوَكُّلِ عَلَى الْحَيِّ الَّذِي لَا يَمُوتُ: ﴿وَكَفَىٰ بِٱللَّهِ وَكِيلًا﴾ وَهُوَ أَرْحَمُ الرَّاحِمِينَ.",
+          "transliteration": "Allâhümme'hrusnâ bi-aynike vahfaznâ bi-hıfzıke yâ ekrame'l-kâdirîne ve yâ erhame'r-râhimîn. Ve rameytü külle men yürîdü binâ sûen bi-hasbiya'llâhu ve ni'me'l-vekîl, ve bi-Kâf Hâ Yâ Ayn Sâd, ve bi-Hâ Mîm Ayn Sîn Kâf, ve bi't-tevekküli ale'l-hayyi'llezî lâ yemût: Ve kefâ billâhi vekîlâ, ve hüve erhamü'r-râhimîn.",
+          "meaning": {
+            "tr": "Allah'ım! Bizi gözetiminle gözet, korumanla koru, ey güç yetirenlerin en cömerdi, ey merhametlilerin en merhametlisi! Bize kötülük dileyen herkese karşı \"Allah bana yeter, O ne güzel vekildir\" sözüyle, Kâf Hâ Yâ Ayn Sâd ile, Hâ Mîm Ayn Sîn Kâf ile ve hiç ölmeyecek olan diri Allah'a tevekkülle karşılık verdim. \"Vekil olarak Allah yeter.\" O, merhametlilerin en merhametlisidir.",
+            "en": "O Allah, watch over us with Your eye and protect us with Your protection, O Most Generous of the able and Most Merciful of the merciful. Against everyone who wishes us harm I have answered with \"Allah is sufficient for me and He is the best guardian\", with Kaf Ha Ya Ayn Sad, with Ha Mim Ayn Sin Qaf, and with trust in the Ever-Living who never dies. \"And Allah is sufficient as a guardian.\" He is the Most Merciful of the merciful.",
+            "nl": "Allah, waak over ons met Uw oog en bescherm ons met Uw bescherming, o Edelmoedigste der machtigen en Barmhartigste der barmhartigen. Iedereen die ons kwaad toewenst heb ik beantwoord met \"God is mij genoeg en Hij is de beste zaakwaarnemer\", met Kaf Ha Ya Ayn Sad, met Ha Mim Ayn Sin Qaf, en met vertrouwen op de Levende die nooit sterft. \"En God volstaat als zaakwaarnemer.\" Hij is de barmhartigste der barmhartigen.",
+            "de": "O Allah, wache über uns mit Deinem Auge und beschütze uns mit Deinem Schutz, o Großzügigster der Mächtigen und Barmherzigster der Barmherzigen. Jedem, der uns Böses will, habe ich mit \"Allah genügt mir, und Er ist der beste Sachwalter\" geantwortet, mit Kaf Ha Ya Ain Sad, mit Ha Mim Ain Sin Qaf und mit dem Vertrauen auf den Lebendigen, der niemals stirbt. \"Und Allah genügt als Sachwalter.\" Er ist der Barmherzigste der Barmherzigen."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Zümer, 38",
+            "en": "Qur'an 39:38",
+            "nl": "Koran 39:38",
+            "de": "Koran 39:38"
+          },
+          "text": "﴿إِنْ أَرَادَنِيَ ٱللَّهُ بِضُرٍّ هَلْ هُنَّ كَٰشِفَٰتُ ضُرِّهِۦٓ أَوْ أَرَادَنِي بِرَحْمَةٍ هَلْ هُنَّ مُمْسِكَٰتُ رَحْمَتِهِۦۚ قُلْ حَسْبِيَ ٱللَّهُۖ عَلَيْهِ يَتَوَكَّلُ ٱلْمُتَوَكِّلُونَ﴾",
+          "transliteration": "İn erâdeniya'llâhu bi-durrin hel hünne kâşifâtü durrihî ev erâdenî bi-rahmetin hel hünne mümsikâtü rahmetih, kul hasbiya'llâh, aleyhi yetevekkelü'l-mütevekkilûn.",
+          "meaning": {
+            "tr": "Allah bana bir zarar vermek isterse, onlar O'nun zararını kaldırabilirler mi? Yahut bana bir rahmet dilerse, O'nun rahmetini önleyebilirler mi? De ki: Allah bana yeter. Tevekkül edenler yalnız O'na güvenip dayanırlar.",
+            "en": "If Allah intended harm for me, could they remove His harm? Or if He intended mercy for me, could they withhold His mercy? Say: Allah is sufficient for me; in Him those who trust put their trust.",
+            "nl": "Als God mij schade wil doen, kunnen zij Zijn schade dan opheffen? Of als Hij mij barmhartigheid wil schenken, kunnen zij Zijn barmhartigheid dan tegenhouden? Zeg: God is mij genoeg; op Hem vertrouwen zij die vertrouwen.",
+            "de": "Wenn Allah mir Schaden zufügen will, können sie dann Seinen Schaden hinwegnehmen? Oder wenn Er mir Barmherzigkeit erweisen will, können sie dann Seine Barmherzigkeit zurückhalten? Sag: Allah genügt mir; auf Ihn verlassen sich die sich Verlassenden."
+          }
+        },
+        {
+          "ref": {
+            "tr": "Tevbe, 129",
+            "en": "Qur'an 9:129",
+            "nl": "Koran 9:129",
+            "de": "Koran 9:129"
+          },
+          "text": "﴿حَسْبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيْهِ تَوَكَّلْتُۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ﴾ وَصَلَّى اللّٰهُ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَآلِهِ وَصَحْبِهِ أَجْمَعِينَ، آمِينَ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+          "transliteration": "Hasbiya'llâhu lâ ilâhe illâ hû, aleyhi tevekkeltü ve hüve Rabbü'l-arşi'l-azîm. Ve salla'llâhu alâ seyyidinâ Muhammedin ve âlihî ve sahbihî ecmaîn, âmîn bi-rahmetike yâ erhame'r-râhimîn.",
+          "meaning": {
+            "tr": "Allah bana yeter. O'ndan başka ilah yoktur. Ben sadece O'na güvenip dayanırım. O yüce Arş'ın sahibidir. Allah, Efendimiz Muhammed'e, ailesine ve bütün ashabına salât eylesin. Âmin, rahmetinle ey merhametlilerin en merhametlisi!",
+            "en": "Allah is sufficient for me. There is no god but Him. In Him I put my trust, and He is the Lord of the Great Throne. May Allah send blessings upon our master Muhammad, his family and all his companions. Amen, by Your mercy, O Most Merciful of the merciful.",
+            "nl": "God is mij genoeg. Er is geen god dan Hij. Op Hem vertrouw ik en Hij is de Heer van de geweldige troon. Moge God zegeningen zenden over onze meester Mohammed, zijn familie en al zijn metgezellen. Amen, door Uw barmhartigheid, o Barmhartigste der barmhartigen.",
+            "de": "Allah genügt mir. Es gibt keinen Gott außer Ihm. Auf Ihn verlasse ich mich, und Er ist der Herr des gewaltigen Thrones. Allah segne unseren Herrn Muhammad, seine Familie und all seine Gefährten. Amin, durch Deine Barmherzigkeit, o Barmherzigster der Barmherzigen."
+          }
+        }
+      ]
     }
   ]
 }
