@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 4,
+  "contentVersion": 5,
   "quotes": {
     "tr": [
       "Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur. — Ra'd, 28",
@@ -43,7 +43,12 @@
       "İman, hem nurdur hem kuvvettir. — Said Nursi",
       "Ey bîçare hasta! Merak etme, sabret. Senin hastalığın sana dert değil belki bir nevi dermandır. — Said Nursi",
       "Dost istersen Allah yeter. Yârân istersen Kur'an yeter. Mal istersen kanaat yeter. Düşman istersen nefis yeter. Nasihat istersen ölüm yeter. — Said Nursi",
-      "Asra yemin olsun ki, insan gerçekten ziyan içindedir. Ancak iman edip salih ameller işleyenler, birbirlerine hakkı tavsiye edenler ve sabrı tavsiye edenler bunun dışındadır. — Asr, 1-3"
+      "Asra yemin olsun ki, insan gerçekten ziyan içindedir. Ancak iman edip salih ameller işleyenler, birbirlerine hakkı tavsiye edenler ve sabrı tavsiye edenler bunun dışındadır. — Asr, 1-3",
+      "De ki: Yeryüzünde dolaşın; Allah'ın yaratmaya nasıl başladığını bir görün. — Ankebût, 20",
+      "Allah'ın rahmetinin eserlerine bir bak; ölmüş yeryüzünü nasıl diriltiyor! — Rûm, 50",
+      "Yeryüzünü size boyun eğdiren O'dur. Öyleyse yerin üzerinde dolaşın ve Allah'ın rızkından yiyin. Dönüş ancak O'nadır. — Mülk, 15",
+      "Deveye bakmıyorlar mı, nasıl yaratılmıştır! Göğe, nasıl yükseltilmiştir! Dağlara, nasıl dikilmiştir! Yeryüzüne, nasıl yayılmıştır! — Gâşiye, 17-20",
+      "Şüphesiz göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için ibretler vardır. — Âl-i İmrân, 190"
     ],
     "en": [
       "Truly, in the remembrance of Allah do hearts find rest. — Quran 13:28",
@@ -86,7 +91,12 @@
       "Faith is both light and strength. — Said Nursi",
       "O helpless sick one, do not worry, be patient. Your illness is not an affliction for you but a kind of cure. — Said Nursi",
       "If you want a friend, Allah is enough. If you want companions, the Quran is enough. If you want wealth, contentment is enough. If you want an enemy, the ego is enough. If you want advice, death is enough. — Said Nursi",
-      "By time, indeed mankind is in loss, except those who believe, do righteous deeds, and urge one another to truth and to patience. — Quran 103:1-3"
+      "By time, indeed mankind is in loss, except those who believe, do righteous deeds, and urge one another to truth and to patience. — Quran 103:1-3",
+      "Say: Travel through the land and see how He began creation. — Quran 29:20",
+      "Look at the traces of Allah's mercy, how He gives life to the earth after its death. — Quran 30:50",
+      "It is He who made the earth subservient to you, so walk through its paths and eat of His provision. And to Him is the resurrection. — Quran 67:15",
+      "Do they not look at the camels, how they were created? And at the sky, how it was raised? And at the mountains, how they were set firm? And at the earth, how it was spread out? — Quran 88:17-20",
+      "Indeed, in the creation of the heavens and the earth and the alternation of night and day are signs for those of understanding. — Quran 3:190"
     ],
     "nl": [
       "Voorwaar, in het gedenken van Allah vinden de harten rust. — Koran 13:28",
@@ -129,7 +139,12 @@
       "Geloof is zowel licht als kracht. — Said Nursi",
       "O zieke, maak je geen zorgen, wees geduldig. Je ziekte is geen kwaal voor je, maar een soort geneesmiddel. — Said Nursi",
       "Wil je een vriend, Allah is genoeg. Wil je gezelschap, de Koran is genoeg. Wil je rijkdom, tevredenheid is genoeg. Wil je een vijand, het ego is genoeg. Wil je raad, de dood is genoeg. — Said Nursi",
-      "Bij de tijd, de mens verkeert waarlijk in verlies, behalve zij die geloven, goede daden doen en elkaar aansporen tot de waarheid en tot geduld. — Koran 103:1-3"
+      "Bij de tijd, de mens verkeert waarlijk in verlies, behalve zij die geloven, goede daden doen en elkaar aansporen tot de waarheid en tot geduld. — Koran 103:1-3",
+      "Zeg: Reis rond op de aarde en zie hoe Hij de schepping begon. — Koran 29:20",
+      "Kijk naar de sporen van Allah's barmhartigheid, hoe Hij de aarde tot leven brengt na haar dood. — Koran 30:50",
+      "Hij is het die de aarde voor jullie dienstbaar heeft gemaakt; wandel dus over haar wegen en eet van Zijn voorziening. En tot Hem is de terugkeer. — Koran 67:15",
+      "Kijken zij dan niet naar de kamelen, hoe zij geschapen zijn? En naar de hemel, hoe hij verheven is? En naar de bergen, hoe zij neergezet zijn? En naar de aarde, hoe zij uitgespreid is? — Koran 88:17-20",
+      "Waarlijk, in de schepping van de hemelen en de aarde en in de afwisseling van nacht en dag zijn tekenen voor de verstandigen. — Koran 3:190"
     ],
     "de": [
       "Wahrlich, im Gedenken Allahs finden die Herzen Ruhe. — Koran 13:28",
@@ -172,7 +187,12 @@
       "Der Glaube ist Licht und Kraft zugleich. — Said Nursi",
       "O Kranker, sorge dich nicht, sei geduldig. Deine Krankheit ist kein Leiden für dich, sondern eine Art Heilmittel. — Said Nursi",
       "Willst du einen Freund, genügt Allah. Willst du Gefährten, genügt der Koran. Willst du Reichtum, genügt Genügsamkeit. Willst du einen Feind, genügt das Ego. Willst du Rat, genügt der Tod. — Said Nursi",
-      "Bei der Zeit, der Mensch ist wahrlich im Verlust, außer denen, die glauben, rechtschaffene Werke tun und einander die Wahrheit und die Geduld ans Herz legen. — Koran 103:1-3"
+      "Bei der Zeit, der Mensch ist wahrlich im Verlust, außer denen, die glauben, rechtschaffene Werke tun und einander die Wahrheit und die Geduld ans Herz legen. — Koran 103:1-3",
+      "Sprich: Reist auf der Erde umher und schaut, wie Er die Schöpfung begonnen hat. — Koran 29:20",
+      "Schau auf die Spuren der Barmherzigkeit Allahs, wie Er die Erde nach ihrem Tod wieder belebt. — Koran 30:50",
+      "Er ist es, der euch die Erde dienstbar gemacht hat; so geht auf ihren Wegen umher und esst von Seiner Versorgung. Und zu Ihm ist die Rückkehr. — Koran 67:15",
+      "Schauen sie denn nicht auf die Kamele, wie sie erschaffen wurden? Und auf den Himmel, wie er emporgehoben wurde? Und auf die Berge, wie sie aufgestellt wurden? Und auf die Erde, wie sie ausgebreitet wurde? — Koran 88:17-20",
+      "Wahrlich, in der Erschaffung der Himmel und der Erde und im Wechsel von Nacht und Tag sind Zeichen für die Verständigen. — Koran 3:190"
     ]
   },
   "prayerBodies": {
