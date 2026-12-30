@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 6,
+  "contentVersion": 7,
+  "minVersion": "3.5.0",
   "quotes": {
     "tr": [
       "Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur. — Ra'd, 28",
